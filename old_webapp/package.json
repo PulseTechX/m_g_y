@@ -1,0 +1,21 @@
+{
+  "name": "motionforge-motion-graphics-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Template-based motion graphics studio for business and finance videos with client-side MP4 export",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "motion-graphics",
+    "canvas-animation",
+    "video-generator",
+    "finance-templates",
+    "youtube-automation",
+    "webcodecs",
+    "mp4-muxer"
+  ],
+  "author": "MotionForge",
+  "license": "MIT"
+}

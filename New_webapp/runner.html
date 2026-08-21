@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MotionForge Headless Runner</title>
+  <style>
+    body, html { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <canvas id="renderCanvas" width="1920" height="1080"></canvas>
+
+  <script type="module">
+    import { TEMPLATES, getTemplate } from './js/templates/index.js';
+    import { exportMP4 } from './js/engine/exporter.js';
+
+    const canvas = document.getElementById('renderCanvas');
+    const ctx = canvas.getContext('2d', { alpha: false });
+
+    window.__MOTIONFORGE_READY__ = true;
+    window.__TEMPLATES_LIST__ = TEMPLATES.map(t => ({
+      id: t.id,
+      name: t.name,
+      category: t.category,
+      duration: t.duration || 5,
+      defaults: t.defaults || {},
+      fields: t.fields || []
+    }));
+
+    window.renderMotionGraphic = async function(options = {}) {
+      const {
+        templateId = 'global-markets-grid',
+        props = {},
+        width = 1920,
+        height = 1080,
+        fps = 60,
+        duration = null,
+        format = 'mp4'
+      } = options;
+
+      const tpl = getTemplate(templateId);
+      if (!tpl) {
+        throw new Error(`Template not found: ${templateId}`);
+      }
+
+      const mergedProps = { ...(tpl.defaults || {}), ...props };
+      const dur = Number(duration || tpl.duration || 5);
+
+      canvas.width = width;
+      canvas.height = height;
+
+      if (format === 'png') {
+        const frameTime = dur * 0.7; // 70% in for high impact snapshot
+        tpl.draw(ctx, width, height, frameTime, dur, mergedProps, { showLogo: false }, null);
+        const dataUrl = canvas.toDataURL('image/png');
+        return {
+          format: 'png',
+          dataBase64: dataUrl.split(',')[1],
+          width,
+          height,
+          duration: dur
+        };
+      }
+
+      // MP4 Video Render
+      const drawFrame = (t) => {
+        tpl.draw(ctx, width, height, t, dur, mergedProps, { showLogo: false }, null);
+      };
+
+      const blob = await exportMP4({
+        canvas,
+        drawFrame,
+        width,
+        height,
+        fps,
+        duration: dur,
+        onProgress: (text, pct) => {
+          if (window.__onProgress) {
+            window.__onProgress(text, pct);
+          }
+        }
+      });
+
+      const arrayBuffer = await blob.arrayBuffer();
+      const uint8Array = new Uint8Array(arrayBuffer);
+      
+      // Convert to base64 chunk by chunk to avoid call stack limits
+      let binary = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < uint8Array.length; i += chunkSize) {
+        binary += String.fromCharCode.apply(null, uint8Array.subarray(i, i + chunkSize));
+      }
+      const base64 = btoa(binary);
+
+      return {
+        format: 'mp4',
+        dataBase64: base64,
+        sizeBytes: uint8Array.length,
+        width,
+        height,
+        fps,
+        duration: dur
+      };
+    };
+  </script>
+</body>
+</html>

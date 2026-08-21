@@ -1,0 +1,1547 @@
+[
+  {
+    "id": "global-markets-grid",
+    "name": "Global Markets Grid",
+    "category": "Daily Staples",
+    "fields": [
+      "markets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "econ-calendar",
+    "name": "Economic Calendar",
+    "category": "Daily Staples",
+    "fields": [
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "top-movers",
+    "name": "Top Movers Leaderboard",
+    "category": "Daily Staples",
+    "fields": [
+      "gainers (textarea)",
+      "losers (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "company-profile",
+    "name": "Company Profile Card",
+    "category": "Daily Staples",
+    "fields": [
+      "ticker (text)",
+      "name (text)",
+      "sector (text)",
+      "marketCap (text)",
+      "pe (text)",
+      "divYield (text)",
+      "about (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "annotated-chart",
+    "name": "Annotated Stock Chart",
+    "category": "Daily Staples",
+    "fields": [
+      "ticker (text)",
+      "values (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cold-open-stat",
+    "name": "Cold-Open Stat",
+    "category": "Daily Staples",
+    "fields": [
+      "stat (text)",
+      "context (text)",
+      "sub (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "person-quote",
+    "name": "Person Quote Card",
+    "category": "Daily Staples",
+    "fields": [
+      "name (text)",
+      "title (text)",
+      "quote (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "agenda-rundown",
+    "name": "Today's Agenda",
+    "category": "Daily Staples",
+    "fields": [
+      "items (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "key-takeaways",
+    "name": "Key Takeaways",
+    "category": "Daily Staples",
+    "fields": [
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "disclaimer-card",
+    "name": "Disclaimer Card",
+    "category": "Daily Staples",
+    "fields": [
+      "channelName (text)",
+      "text (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "futures-strip",
+    "name": "Futures Strip",
+    "category": "Market Boards",
+    "fields": [
+      "futures (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "commodities-board",
+    "name": "Commodities Board",
+    "category": "Market Boards",
+    "fields": [
+      "commodities (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crypto-board",
+    "name": "Crypto Board",
+    "category": "Market Boards",
+    "fields": [
+      "coins (textarea)",
+      "dominance (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bond-yield-board",
+    "name": "Bond Yield Board",
+    "category": "Market Boards",
+    "fields": [
+      "y2 (number)",
+      "y10 (number)",
+      "y30 (number)",
+      "prev2 (number)",
+      "prev10 (number)",
+      "prev30 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fx-dashboard",
+    "name": "FX Dashboard",
+    "category": "Market Boards",
+    "fields": [
+      "pairs (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sector-treemap",
+    "name": "Sector Treemap",
+    "category": "Market Boards",
+    "fields": [
+      "sectors (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "earnings-week",
+    "name": "Earnings Week Calendar",
+    "category": "Market Boards",
+    "fields": [
+      "days (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ipo-radar",
+    "name": "IPO Radar",
+    "category": "Market Boards",
+    "fields": [
+      "ipos (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ex-dividend",
+    "name": "Ex-Dividend Week",
+    "category": "Market Boards",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "central-bank-board",
+    "name": "Central Bank Rates",
+    "category": "Market Boards",
+    "fields": [
+      "banks (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "comment-of-the-day",
+    "name": "Comment of the Day",
+    "category": "Engagement",
+    "fields": [
+      "username (text)",
+      "handle (text)",
+      "comment (textarea)",
+      "likes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "poll-results",
+    "name": "Poll Results Reveal",
+    "category": "Engagement",
+    "fields": [
+      "question (text)",
+      "options (textarea)",
+      "totalVotes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "prediction-scorecard",
+    "name": "Prediction Scorecard",
+    "category": "Engagement",
+    "fields": [
+      "calls (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "term-of-the-day",
+    "name": "Term of the Day",
+    "category": "Engagement",
+    "fields": [
+      "term (text)",
+      "tag (text)",
+      "definition (textarea)",
+      "example (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "midway-recap",
+    "name": "Midway Recap",
+    "category": "Engagement",
+    "fields": [
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "next-video-teaser",
+    "name": "Next Video Teaser",
+    "category": "Engagement",
+    "fields": [
+      "title (text)",
+      "hook (text)",
+      "when (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "analyst-ratings",
+    "name": "Analyst Ratings Board",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "ticker (text)",
+      "buy (number)",
+      "hold (number)",
+      "sell (number)",
+      "avgTarget (number)",
+      "currentPrice (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "price-target-ladder",
+    "name": "Price Target Ladder",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "targets (textarea)",
+      "currentPrice (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "insider-activity",
+    "name": "Insider Activity",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "ticker (text)",
+      "buys (textarea)",
+      "sells (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "institutional-holders",
+    "name": "Institutional Holders",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "ticker (text)",
+      "holders (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "daily-edition",
+    "name": "Daily Edition Card",
+    "category": "Openers & Hooks",
+    "fields": [
+      "showName (text)",
+      "edition (text)",
+      "date (text)",
+      "tagline (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "three-things",
+    "name": "3 Things Today",
+    "category": "Openers & Hooks",
+    "fields": [
+      "things (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "event-countdown",
+    "name": "Event Countdown",
+    "category": "Openers & Hooks",
+    "fields": [
+      "eventName (text)",
+      "countdown (text)",
+      "note (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "opening-bell",
+    "name": "Opening Bell",
+    "category": "Openers & Hooks",
+    "fields": [
+      "exchange (text)",
+      "time (text)",
+      "date (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "then-vs-now",
+    "name": "Then vs Now",
+    "category": "Storytelling",
+    "fields": [
+      "metric (text)",
+      "thenValue (text)",
+      "thenYear (text)",
+      "nowValue (text)",
+      "nowYear (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "headline-stack",
+    "name": "Headline Stack",
+    "category": "Storytelling",
+    "fields": [
+      "topic (text)",
+      "headlines (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "know-dont-know",
+    "name": "Know / Don't Know",
+    "category": "Storytelling",
+    "fields": [
+      "topic (text)",
+      "known (textarea)",
+      "unknown (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "how-it-works",
+    "name": "How It Works",
+    "category": "Storytelling",
+    "fields": [
+      "title (text)",
+      "steps (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "history-timeline",
+    "name": "History Timeline",
+    "category": "Storytelling",
+    "fields": [
+      "title (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "analogy-card",
+    "name": "Analogy Card",
+    "category": "Storytelling",
+    "fields": [
+      "emoji (text)",
+      "concept (text)",
+      "analogy (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "buyback-card",
+    "name": "Buyback Announcement",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "ticker (text)",
+      "company (text)",
+      "amount (number)",
+      "pctOfMkt (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "guidance-consensus",
+    "name": "Guidance vs Consensus",
+    "category": "Company Deep-Dive",
+    "fields": [
+      "ticker (text)",
+      "metric (text)",
+      "guideLow (number)",
+      "guideHigh (number)",
+      "consensus (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "rate-path",
+    "name": "Rate Path Tracker",
+    "category": "Macro Policy",
+    "fields": [
+      "path (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "global-cpi",
+    "name": "Global CPI Comparison",
+    "category": "Macro Policy",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gdp-leaderboard",
+    "name": "GDP Growth Leaderboard",
+    "category": "Macro Policy",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "recession-gauge",
+    "name": "Recession Probability",
+    "category": "Macro Policy",
+    "fields": [
+      "probability (number)",
+      "model (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "geo-risk",
+    "name": "Geopolitical Risk Meter",
+    "category": "Macro Policy",
+    "fields": [
+      "score (number)",
+      "hotspots (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "policy-impact",
+    "name": "Policy → Sectors Impact",
+    "category": "Macro Policy",
+    "fields": [
+      "policy (text)",
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "milestone",
+    "name": "Milestone Celebration",
+    "category": "Engagement",
+    "fields": [
+      "number (number)",
+      "label (text)",
+      "channelName (text)",
+      "thanks (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "week-ahead",
+    "name": "Week Ahead Watchlist",
+    "category": "Closers",
+    "fields": [
+      "days (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "endscreen-dual",
+    "name": "Endscreen (2 Videos)",
+    "category": "Closers",
+    "fields": [
+      "video1 (text)",
+      "video2 (text)",
+      "channelName (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sources-strip",
+    "name": "Sources & Credits",
+    "category": "Closers",
+    "fields": [
+      "sources (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "title-card",
+    "name": "Big Title Intro",
+    "category": "Text",
+    "fields": [
+      "title (text)",
+      "subtitle (text)",
+      "company (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "section-header",
+    "name": "Section Header",
+    "category": "Text",
+    "fields": [
+      "chapter (text)",
+      "title (text)",
+      "subtitle (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "lower-third",
+    "name": "Lower Third",
+    "category": "Text",
+    "fields": [
+      "name (text)",
+      "role (text)",
+      "company (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bullet-list",
+    "name": "Bullet List Reveal",
+    "category": "Text",
+    "fields": [
+      "title (text)",
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "numbered-list",
+    "name": "Numbered List",
+    "category": "Text",
+    "fields": [
+      "title (text)",
+      "items (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "quote-card",
+    "name": "Quote Card",
+    "category": "Text",
+    "fields": [
+      "quote (textarea)",
+      "author (text)",
+      "role (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tweet-card",
+    "name": "Social Post Card",
+    "category": "Text",
+    "fields": [
+      "author (text)",
+      "handle (text)",
+      "text (textarea)",
+      "replies (text)",
+      "retweets (text)",
+      "likes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "banner",
+    "name": "Insight Banner",
+    "category": "Text",
+    "fields": [
+      "label (text)",
+      "text (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "kpi-counter",
+    "name": "KPI Counter",
+    "category": "Finance KPI",
+    "fields": [
+      "title (text)",
+      "value (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "growth (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dual-kpi",
+    "name": "Dual KPI Cards",
+    "category": "Finance KPI",
+    "fields": [
+      "title (text)",
+      "label1 (text)",
+      "value1 (number)",
+      "prefix1 (text)",
+      "suffix1 (text)",
+      "delta1 (text)",
+      "label2 (text)",
+      "value2 (number)",
+      "prefix2 (text)",
+      "suffix2 (text)",
+      "delta2 (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "target-milestone",
+    "name": "Target Milestone",
+    "category": "Finance KPI",
+    "fields": [
+      "title (text)",
+      "current (number)",
+      "target (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "label (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bar-chart",
+    "name": "Bar Chart Reveal",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "horizontal-bar",
+    "name": "Horizontal Bar Chart",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "line-chart",
+    "name": "Line Chart Reveal",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "area-chart",
+    "name": "Area Chart Reveal",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "donut-chart",
+    "name": "Donut Chart",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "candlestick-chart",
+    "name": "Candlestick Chart",
+    "category": "Charts",
+    "fields": [
+      "title (text)",
+      "candles (text)",
+      "labels (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stock-ticker",
+    "name": "Stock Ticker Card",
+    "category": "Finance Metrics",
+    "fields": [
+      "symbol (text)",
+      "company (text)",
+      "price (number)",
+      "change (text)",
+      "decimals (number)",
+      "tickerText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crypto-sparkline",
+    "name": "Crypto Sparkline",
+    "category": "Finance Metrics",
+    "fields": [
+      "symbol (text)",
+      "name (text)",
+      "price (number)",
+      "change (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "waterfall-pl",
+    "name": "Waterfall P&L",
+    "category": "Finance Metrics",
+    "fields": [
+      "title (text)",
+      "rows (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fed-rate-gauge",
+    "name": "FOMC Rate Probability",
+    "category": "Macro Policy",
+    "fields": [
+      "meetingDate (text)",
+      "probCut (number)",
+      "probPause (number)",
+      "probHike (number)",
+      "currentRate (number)",
+      "expectedMove (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "yield-curve-inversion",
+    "name": "Yield Curve 2Y/10Y",
+    "category": "Macro Policy",
+    "fields": [
+      "title (text)",
+      "y1M (number)",
+      "y3M (number)",
+      "y6M (number)",
+      "y1Y (number)",
+      "y2Y (number)",
+      "y5Y (number)",
+      "y10Y (number)",
+      "y30Y (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cpi-inflation-breakdown",
+    "name": "CPI Inflation Breakdown",
+    "category": "Macro Policy",
+    "fields": [
+      "month (text)",
+      "headline (number)",
+      "core (number)",
+      "shelter (number)",
+      "services (number)",
+      "food (number)",
+      "energy (number)",
+      "goods (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "us-debt-clock",
+    "name": "US Debt Clock",
+    "category": "Macro Policy",
+    "fields": [
+      "totalDebt (number)",
+      "debtToGdp (number)",
+      "interestExpense (number)",
+      "perCitizen (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-tank",
+    "name": "Fed Balance Sheet Tank",
+    "category": "Macro Policy",
+    "fields": [
+      "totalAssets (number)",
+      "peakAssets (number)",
+      "runoffRate (number)",
+      "reverseRepo (number)",
+      "bankReserves (number)",
+      "status (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "unemployment-phillips",
+    "name": "Labor Market Dashboard",
+    "category": "Labor Market",
+    "fields": [
+      "unemployment (number)",
+      "prevUnemployment (number)",
+      "nfp (number)",
+      "prevNfp (number)",
+      "wageGrowth (number)",
+      "targetUnemployment (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crude-oil-barrel",
+    "name": "Oil Barrel Breakdown",
+    "category": "Energy & Commodities",
+    "fields": [
+      "benchmark (text)",
+      "crudePrice (number)",
+      "refining (number)",
+      "distribution (number)",
+      "taxes (number)",
+      "drillingMargin (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "maritime-chokepoint",
+    "name": "Maritime Chokepoint",
+    "category": "Energy & Commodities",
+    "fields": [
+      "chokepointName (text)",
+      "dailyFlow (number)",
+      "globalOilPct (number)",
+      "insuranceSpike (number)",
+      "transitDelay (number)",
+      "region (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "uranium-squeeze",
+    "name": "Uranium Supply Deficit",
+    "category": "Energy & Commodities",
+    "fields": [
+      "spotPrice (number)",
+      "annualDemand (number)",
+      "minedSupply (number)",
+      "secondarySupply (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gold-dollar-scale",
+    "name": "Gold vs Dollar Scale",
+    "category": "Energy & Commodities",
+    "fields": [
+      "goldPrice (number)",
+      "dxy (number)",
+      "goldMove (number)",
+      "dxyMove (number)",
+      "realYield (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "spr-gauge",
+    "name": "US SPR Capacity",
+    "category": "Macro Policy",
+    "fields": [
+      "currentSPR (number)",
+      "maxCapacity (number)",
+      "histAvg (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "clean-energy-density",
+    "name": "Energy Capacity Factor",
+    "category": "Energy & Commodities",
+    "fields": [
+      "nuclear (number)",
+      "gas (number)",
+      "wind (number)",
+      "solar (number)",
+      "powerOutput (number)",
+      "context (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "nvidia-revenue-waterfall",
+    "name": "Nvidia Revenue Waterfall",
+    "category": "Big Tech & AI",
+    "fields": [
+      "quarter (text)",
+      "dataCenter (number)",
+      "gaming (number)",
+      "enterprise (number)",
+      "automotive (number)",
+      "totalRevenue (number)",
+      "yoyGrowth (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ai-datacenter-pipeline",
+    "name": "AI Power Pipeline",
+    "category": "Big Tech & AI",
+    "fields": [
+      "companies (textarea)",
+      "totalGW (number)",
+      "projected2030 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "inference-cost-paradox",
+    "name": "Inference Cost Paradox",
+    "category": "Big Tech & AI",
+    "fields": [
+      "trainingCost (number)",
+      "inferencePerQuery (number)",
+      "enterpriseARPU (number)",
+      "queryVolume (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bitcoin-miner-pivot",
+    "name": "Miner AI Pivot",
+    "category": "Big Tech & AI",
+    "fields": [
+      "minerTicker (text)",
+      "btcHashrate (number)",
+      "aiComputeMW (number)",
+      "totalMW (number)",
+      "leaseRevenue (number)",
+      "btcMargin (number)",
+      "aiMargin (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "semi-supply-chain",
+    "name": "Chip Supply Chain",
+    "category": "Big Tech & AI",
+    "fields": [
+      "node1 (textarea)",
+      "node2 (textarea)",
+      "node3 (textarea)",
+      "node4 (textarea)",
+      "leadTime (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "big-tech-capex",
+    "name": "Big Tech CapEx Tracker",
+    "category": "Big Tech & AI",
+    "fields": [
+      "companies (textarea)",
+      "year (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fear-greed-gauge",
+    "name": "Fear & Greed Index",
+    "category": "Wall Street",
+    "fields": [
+      "score (number)",
+      "status (text)",
+      "prevClose (number)",
+      "yearAvg (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "market-breadth",
+    "name": "S&P 500 Breadth",
+    "category": "Wall Street",
+    "fields": [
+      "top7Return (number)",
+      "other493Return (number)",
+      "concentration (number)",
+      "top7Names (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "nasdaq-liquidity",
+    "name": "24hr Liquidity Curve",
+    "category": "Wall Street",
+    "fields": [
+      "peakVolume (number)",
+      "overnightVolume (number)",
+      "spreadNormal (number)",
+      "spreadOvernight (number)",
+      "flashCrashProb (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sector-heatmap",
+    "name": "Sector Heatmap",
+    "category": "Wall Street",
+    "fields": [
+      "sectors (textarea)",
+      "date (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "short-squeeze",
+    "name": "Short Squeeze Radar",
+    "category": "Wall Street",
+    "fields": [
+      "ticker (text)",
+      "shortInterest (number)",
+      "daysToCover (number)",
+      "borrowFee (number)",
+      "floatShorted (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "vix-spike",
+    "name": "VIX Panic Meter",
+    "category": "Wall Street",
+    "fields": [
+      "currentVIX (number)",
+      "dailyChange (number)",
+      "vix2008 (number)",
+      "vix2020 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "pe-valuation",
+    "name": "P/E Multiple Benchmark",
+    "category": "Corporate Finance",
+    "fields": [
+      "peers (textarea)",
+      "industryMedian (number)",
+      "metric (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "eps-beat-miss",
+    "name": "Earnings Beat / Miss",
+    "category": "Corporate Finance",
+    "fields": [
+      "company (text)",
+      "ticker (text)",
+      "epsExpected (number)",
+      "epsActual (number)",
+      "revExpected (number)",
+      "revActual (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fcf-drain",
+    "name": "FCF Yield Drain",
+    "category": "Corporate Finance",
+    "fields": [
+      "netIncome (number)",
+      "opCashFlow (number)",
+      "capex (number)",
+      "sbc (number)",
+      "trueFCF (number)",
+      "fcfYield (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ma-map",
+    "name": "M&A Deal Card",
+    "category": "Corporate Finance",
+    "fields": [
+      "acquirer (text)",
+      "acquirerTicker (text)",
+      "target (text)",
+      "targetTicker (text)",
+      "dealValue (number)",
+      "premium (number)",
+      "cashPct (number)",
+      "stockPct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "debt-maturity-wall",
+    "name": "Debt Maturity Wall",
+    "category": "Corporate Finance",
+    "fields": [
+      "maturities (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dividend-safety",
+    "name": "Dividend Safety Score",
+    "category": "Corporate Finance",
+    "fields": [
+      "ticker (text)",
+      "divYield (number)",
+      "payoutRatio (number)",
+      "annualFCF (number)",
+      "safetyScore (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dxy-radar",
+    "name": "Dollar Strength Radar",
+    "category": "Global Trade",
+    "fields": [
+      "dxy (number)",
+      "eurusd (number)",
+      "usdjpy (number)",
+      "usdinr (number)",
+      "gbpusd (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "oil-inflation-tax",
+    "name": "Oil Import Squeeze",
+    "category": "Global Trade",
+    "fields": [
+      "country (text)",
+      "currency (text)",
+      "importDependency (number)",
+      "oilBill (number)",
+      "currencyDelta (number)",
+      "forexDrain (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "brics-g7",
+    "name": "BRICS vs G7 GDP",
+    "category": "Global Trade",
+    "fields": [
+      "bricsShare (number)",
+      "g7Share (number)",
+      "tradeShare (number)",
+      "popShare (number)",
+      "crossoverYear (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gold-reserves",
+    "name": "Central Bank Gold Buy",
+    "category": "Global Trade",
+    "fields": [
+      "countries (textarea)",
+      "totalTonnes (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tariff-impact",
+    "name": "Tariff Price Ladder",
+    "category": "Global Trade",
+    "fields": [
+      "baseCost (number)",
+      "tariffPct (number)",
+      "freight (number)",
+      "retailMarkup (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fii-flows",
+    "name": "FII Flow Tracker",
+    "category": "Global Trade",
+    "fields": [
+      "market (text)",
+      "dailyFlow (number)",
+      "monthlyCumulative (number)",
+      "ytdCumulative (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "delinquency-cliff",
+    "name": "Credit Delinquency Cliff",
+    "category": "Consumer & Housing",
+    "fields": [
+      "ccDelinquency (number)",
+      "autoDelinquency (number)",
+      "totalCardDebt (number)",
+      "level2008 (number)",
+      "level2019 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "mortgage-lock-in",
+    "name": "Mortgage Payment Shock",
+    "category": "Consumer & Housing",
+    "fields": [
+      "homePrice (number)",
+      "lowRate (number)",
+      "highRate (number)",
+      "loanTerm (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "savings-depletion",
+    "name": "Savings Rate Depletion",
+    "category": "Consumer & Housing",
+    "fields": [
+      "currentRate (number)",
+      "peakRate (number)",
+      "histAvg (number)",
+      "excessSavings (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cost-of-living",
+    "name": "Cost of Living Gap",
+    "category": "Consumer & Housing",
+    "fields": [
+      "housing (number)",
+      "groceries (number)",
+      "energy (number)",
+      "healthcare (number)",
+      "wages (number)",
+      "period (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "trade-down-index",
+    "name": "Retail Trade-Down",
+    "category": "Consumer & Housing",
+    "fields": [
+      "premiumShare (number)",
+      "privateLabelGrowth (number)",
+      "discountRetailer (text)",
+      "discountRevenue (number)",
+      "savingsPerBasket (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "layoff-tracker",
+    "name": "Layoff Tracker",
+    "category": "Consumer & Housing",
+    "fields": [
+      "monthlyData (textarea)",
+      "topCompanies (text)",
+      "sectorSplit (text)",
+      "totalYTD (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "headline-ticker",
+    "name": "Breaking Headline Ribbon",
+    "category": "Storytelling",
+    "fields": [
+      "topicTag (text)",
+      "headline (text)",
+      "statText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "chapter-countdown",
+    "name": "Chapter Progress Bar",
+    "category": "Storytelling",
+    "fields": [
+      "currentChapter (number)",
+      "totalChapters (number)",
+      "topicTitle (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "citation-card",
+    "name": "Source Citation Card",
+    "category": "Storytelling",
+    "fields": [
+      "source (text)",
+      "date (text)",
+      "quote (textarea)",
+      "page (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "myth-reality",
+    "name": "Myth vs Reality",
+    "category": "Storytelling",
+    "fields": [
+      "myth (textarea)",
+      "reality (textarea)",
+      "metric (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "poll-prompt",
+    "name": "Community Poll Card",
+    "category": "Storytelling",
+    "fields": [
+      "question (text)",
+      "optionA (text)",
+      "optionB (text)",
+      "cta (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subscribe-endscreen",
+    "name": "Subscribe Endscreen",
+    "category": "Storytelling",
+    "fields": [
+      "channelHandle (text)",
+      "milestone (text)",
+      "ctaText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "comparison-card",
+    "name": "Comparison Card",
+    "category": "Comparison",
+    "fields": [
+      "title (text)",
+      "leftTitle (text)",
+      "leftValue (number)",
+      "rightTitle (text)",
+      "rightValue (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "leftColor (color)",
+      "rightColor (color)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "myth-fact",
+    "name": "Myth vs Fact",
+    "category": "Comparison",
+    "fields": [
+      "title (text)",
+      "myth (textarea)",
+      "fact (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "pros-cons",
+    "name": "Pros & Cons",
+    "category": "Comparison",
+    "fields": [
+      "title (text)",
+      "pros (textarea)",
+      "cons (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "risk-reward",
+    "name": "Risk / Reward",
+    "category": "Comparison",
+    "fields": [
+      "title (text)",
+      "riskLabel (text)",
+      "riskValue (number)",
+      "rewardLabel (text)",
+      "rewardValue (number)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stats-grid",
+    "name": "Stats Grid",
+    "category": "Business",
+    "fields": [
+      "title (text)",
+      "stats (textarea)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "timeline",
+    "name": "Timeline",
+    "category": "Business",
+    "fields": [
+      "title (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "table",
+    "name": "Data Table",
+    "category": "Business",
+    "fields": [
+      "title (text)",
+      "col1 (text)",
+      "col2 (text)",
+      "col3 (text)",
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "breaking-news",
+    "name": "Breaking News",
+    "category": "Marketing",
+    "fields": [
+      "headline (text)",
+      "sub (text)",
+      "source (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cta-outro",
+    "name": "CTA Outro",
+    "category": "Marketing",
+    "fields": [
+      "headline (text)",
+      "sub (text)",
+      "button (text)",
+      "website (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subscribe-bell",
+    "name": "Subscribe Bell",
+    "category": "Marketing",
+    "fields": [
+      "channel (text)",
+      "tagline (text)",
+      "button (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "social-follow",
+    "name": "Social Follow",
+    "category": "Marketing",
+    "fields": [
+      "title (text)",
+      "platform1 (text)",
+      "handle1 (text)",
+      "platform2 (text)",
+      "handle2 (text)",
+      "accent (color)"
+    ]
+  }
+]

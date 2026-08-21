@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "ai-datacenter-pipeline",
+    "name": "AI Power Pipeline",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "big-tech-capex",
+    "name": "Big Tech CapEx Tracker",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "bitcoin-miner-pivot",
+    "name": "Miner AI Pivot",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "inference-cost-paradox",
+    "name": "Inference Cost Paradox",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "nvidia-revenue-waterfall",
+    "name": "Nvidia Revenue Waterfall",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "semi-supply-chain",
+    "name": "Chip Supply Chain",
+    "file": "big-tech-ai.js"
+  },
+  {
+    "id": "comparison-card",
+    "name": "Comparison Card",
+    "file": "comparison.js"
+  },
+  {
+    "id": "myth-fact",
+    "name": "Myth vs Fact",
+    "file": "comparison.js"
+  },
+  {
+    "id": "pros-cons",
+    "name": "Pros & Cons",
+    "file": "comparison.js"
+  },
+  {
+    "id": "risk-reward",
+    "name": "Risk / Reward",
+    "file": "comparison.js"
+  },
+  {
+    "id": "cost-of-living",
+    "name": "Cost of Living Gap",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "delinquency-cliff",
+    "name": "Credit Delinquency Cliff",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "layoff-tracker",
+    "name": "Layoff Tracker",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "mortgage-lock-in",
+    "name": "Mortgage Payment Shock",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "savings-depletion",
+    "name": "Savings Rate Depletion",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "trade-down-index",
+    "name": "Retail Trade-Down",
+    "file": "consumer-housing.js"
+  },
+  {
+    "id": "acronym-expander",
+    "name": "Acronym Expander",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "affordability-gap-divergence",
+    "name": "Affordability Gap Divergence",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "analogy-visual-card",
+    "name": "Analogy Visual Card",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "bnpl-phantom-debt-stack",
+    "name": "BNPL Phantom Debt",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "commercial-lease-expiration-cliff",
+    "name": "Lease Expiration Cliff",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "consumer-sentiment-vs-hard-data",
+    "name": "Sentiment vs Hard Data",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "credit-card-minimum-payment-trap",
+    "name": "Min Payment Trap",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "credit-score-migration-curve",
+    "name": "Credit Score Migration",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "etymology-term-deconstruct",
+    "name": "Etymology Deconstruct",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "gig-economy-dual-jobholder-tracker",
+    "name": "Dual Jobholder Tracker",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "layoff-severance-runway",
+    "name": "Layoff Severance Runway",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "lexicon-glossary-card",
+    "name": "Lexicon Glossary Card",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "mortgage-rate-lock-in-golden-handcuffs",
+    "name": "Mortgage Rate Lock-In",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "plain-english-translator",
+    "name": "Plain English Translator",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "real-wage-inflation-erosion",
+    "name": "Real Wage Erosion",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "regional-bank-cre-exposure-ratio",
+    "name": "Regional Bank CRE Exposure",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "rent-vs-own-monthly-spread",
+    "name": "Rent vs Own Spread",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "student-loan-payment-resumption",
+    "name": "Student Loan Resumption",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "subprime-auto-repossession-spike",
+    "name": "Auto Repossession Spike",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "unrealized-securities-losses-tank",
+    "name": "Unrealized Losses Tank",
+    "file": "consumer-jargon.js"
+  },
+  {
+    "id": "debt-maturity-wall",
+    "name": "Debt Maturity Wall",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "dividend-safety",
+    "name": "Dividend Safety Score",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "eps-beat-miss",
+    "name": "Earnings Beat / Miss",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "fcf-drain",
+    "name": "FCF Yield Drain",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "ma-map",
+    "name": "M&A Deal Card",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "pe-valuation",
+    "name": "P/E Multiple Benchmark",
+    "file": "corporate-finance.js"
+  },
+  {
+    "id": "activist-hedge-fund-campaign",
+    "name": "Activist Fund Campaign",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "burn-rate-runway-countdown",
+    "name": "Burn Rate Runway Countdown",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "cause-and-effect-split-card",
+    "name": "Cause & Effect Split",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "corporate-bond-yield-spread",
+    "name": "Corporate Bond Yield Spread",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "debt-covenant-tripwire",
+    "name": "Debt Covenant Tripwire",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "dividend-payout-danger-zone",
+    "name": "Dividend Payout Danger Zone",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "ebitda-add-back-dissector",
+    "name": "EBITDA Add-Back Dissector",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "enterprise-value-bridge",
+    "name": "Enterprise Value Bridge",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "four-pillar-matrix",
+    "name": "Four Pillar Matrix",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "golden-parachute-executive-payout",
+    "name": "Golden Parachute Payout",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "goodwill-impairment-write-down",
+    "name": "Goodwill Impairment",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "if-then-conditional-card",
+    "name": "IF → THEN Conditional",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "lbo-debt-engineering-stack",
+    "name": "LBO Debt Engineering Stack",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "premises-to-conclusion-logic",
+    "name": "Premises to Conclusion",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "saas-magic-number-card",
+    "name": "SaaS Magic Number Card",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "share-count-dilution-ladder",
+    "name": "Share Count Dilution",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "spin-off-carve-out-tree",
+    "name": "Spin-Off Carve-Out Tree",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "the-three-rules-list",
+    "name": "The Three Rules List",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "unit-margin-cost-stack",
+    "name": "Unit Margin Cost Stack",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "working-capital-cash-conversion-cycle",
+    "name": "Cash Conversion Cycle",
+    "file": "corporate-logic.js"
+  },
+  {
+    "id": "agenda-rundown",
+    "name": "Today's Agenda",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "annotated-chart",
+    "name": "Annotated Stock Chart",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "cold-open-stat",
+    "name": "Cold-Open Stat",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "company-profile",
+    "name": "Company Profile Card",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "disclaimer-card",
+    "name": "Disclaimer Card",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "econ-calendar",
+    "name": "Economic Calendar",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "global-markets-grid",
+    "name": "Global Markets Grid",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "key-takeaways",
+    "name": "Key Takeaways",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "person-quote",
+    "name": "Person Quote Card",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "top-movers",
+    "name": "Top Movers Leaderboard",
+    "file": "daily-staples.js"
+  },
+  {
+    "id": "causality-domino-chain",
+    "name": "Causality Domino Chain",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "chiplet-exploded",
+    "name": "Chiplet Exploded View",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "court-docket",
+    "name": "Court Docket Ruling",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "fed-statement-diff",
+    "name": "Fed Statement Redline",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "feedback-loop",
+    "name": "Vicious Feedback Loop",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "iceberg-risk",
+    "name": "Iceberg Shadow Risk",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "k-shaped-divergence",
+    "name": "K-Shaped Divergence",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "liquidity-pipes",
+    "name": "Liquidity Conduit Pipes",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "memory-bus-highway",
+    "name": "Memory Bus Highway",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "trade-route-divert",
+    "name": "Trade Route Divert Map",
+    "file": "documentary-batch1.js"
+  },
+  {
+    "id": "energy-pipeline",
+    "name": "Energy Pipeline Network",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "margin-call-cascade",
+    "name": "Margin Call Cascade",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "monopoly-radar",
+    "name": "Monopoly Node Radar",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "sanctions-curtain",
+    "name": "Sanctions Iron Curtain",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "seniority-stack",
+    "name": "Liquidation Seniority Stack",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "settlement-chokepoint",
+    "name": "Settlement Chokepoint",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "sponge-saturation",
+    "name": "Sponge Saturation Tank",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "subsea-cable",
+    "name": "Subsea Cable Highway",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "t-account",
+    "name": "Balance Sheet T-Account",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "tariff-ladder",
+    "name": "Tariff Escalation Ladder",
+    "file": "documentary-batch2.js"
+  },
+  {
+    "id": "aid-capital-flow",
+    "name": "Sovereign Capital Flow",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "bloc-polarizer",
+    "name": "Sovereign Bloc Polarizer",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "credit-multiplier",
+    "name": "Credit Creation Multiplier",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "dual-mandate",
+    "name": "Dual Mandate Scale",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "fx-swap-loop",
+    "name": "FX Swap Dollar Loop",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "mineral-globe",
+    "name": "Mineral Concentration Globe",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "reserve-crosshair",
+    "name": "Reserve Days Crosshair",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "run-on-bank",
+    "name": "Run on the Bank Gauge",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "sec-10k-highlighter",
+    "name": "SEC 10-K Risk Highlighter",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "shadow-bank",
+    "name": "Shadow Bank Intermediary",
+    "file": "documentary-batch3.js"
+  },
+  {
+    "id": "antitrust-market-share-pie",
+    "name": "Antitrust Market Share Pie",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "cantillon-pyramid",
+    "name": "Cantillon Effect Pyramid",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "executive-order-seal",
+    "name": "Executive Order Seal",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "flywheel-accelerator",
+    "name": "Flywheel Accelerator",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "hawk-dove-scale",
+    "name": "Central Banker Hawk-Dove Scale",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "liquidity-trap-drain",
+    "name": "Liquidity Trap Drain",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "lobbying-funnel",
+    "name": "Lobbying Capital Funnel",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "moral-hazard-net",
+    "name": "Moral Hazard Safety Net",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "patent-moat-shield",
+    "name": "Patent Moat Shield",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "shrinkflation-scanner",
+    "name": "Shrinkflation Scanner",
+    "file": "documentary-batch4.js"
+  },
+  {
+    "id": "activist-investor-siege",
+    "name": "Activist Investor Siege",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "capex-vs-depreciation-gap",
+    "name": "CapEx vs Depreciation Gap",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "debt-service-coverage-gauge",
+    "name": "Debt Service Coverage Ratio",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "deal-structure-pie",
+    "name": "LBO Capital Stack",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "free-cash-flow-burn-clock",
+    "name": "Free Cash Flow Burn Clock",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "insider-dump-alert",
+    "name": "Insider Dump Alert",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "merger-synergy-matrix",
+    "name": "Merger Synergy Matrix",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "revenue-mix-treemap",
+    "name": "Revenue Mix Treemap",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "supply-chain-single-point-failure",
+    "name": "Supply Chain Chokepoint",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "unit-economics-breakdown",
+    "name": "Unit Economics Waterfall",
+    "file": "documentary-batch5.js"
+  },
+  {
+    "id": "bubble-anatomy-curve",
+    "name": "Bubble Anatomy Curve",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "causality-domino-chain-b6",
+    "name": "Causality Domino Chain (Contagion)",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "crisis-phase-stepper",
+    "name": "Crisis Phase Stepper",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "event-ripple-chronometer",
+    "name": "Event Ripple Chronometer",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "historical-parallel-split",
+    "name": "Historical Parallel Split",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "iceberg-shadow-risk",
+    "name": "Iceberg Shadow Risk",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "liquidation-cascade-meter",
+    "name": "Liquidation Cascade Meter",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "market-regime-matrix",
+    "name": "Market Regime Matrix",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "policy-lag-ruler",
+    "name": "Policy Lag Ruler",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "yield-curve-reversion-history",
+    "name": "Yield Curve Reversion History",
+    "file": "documentary-batch6.js"
+  },
+  {
+    "id": "3d-chiplet-exploded-view",
+    "name": "3D Chiplet Exploded View",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "datacenter-thermal-cooling",
+    "name": "Datacenter Thermal Cooling",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "inference-cost-collapse",
+    "name": "Inference Cost Collapse",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "margin-call-cascade-b7",
+    "name": "Margin Call Cascade (Deleveraging)",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "memory-bus-highway-b7",
+    "name": "Memory Bus Highway (Bandwidth)",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "sanctions-iron-curtain",
+    "name": "Sanctions Iron Curtain",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "tariff-escalation-ladder",
+    "name": "Tariff Escalation Ladder",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "trade-route-divert-map",
+    "name": "Trade Route Divert Map",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "vicious-feedback-loop",
+    "name": "Vicious Feedback Loop",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "waterfall-seniority-stack",
+    "name": "Capital Structure Waterfall",
+    "file": "documentary-batch7.js"
+  },
+  {
+    "id": "clean-energy-density",
+    "name": "Energy Capacity Factor",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "crude-oil-barrel",
+    "name": "Oil Barrel Breakdown",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "gold-dollar-scale",
+    "name": "Gold vs Dollar Scale",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "maritime-chokepoint",
+    "name": "Maritime Chokepoint",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "spr-gauge",
+    "name": "US SPR Capacity",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "uranium-squeeze",
+    "name": "Uranium Supply Deficit",
+    "file": "energy-commodities.js"
+  },
+  {
+    "id": "analyst-ratings",
+    "name": "Analyst Ratings Board",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "comment-of-the-day",
+    "name": "Comment of the Day",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "insider-activity",
+    "name": "Insider Activity",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "institutional-holders",
+    "name": "Institutional Holders",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "midway-recap",
+    "name": "Midway Recap",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "next-video-teaser",
+    "name": "Next Video Teaser",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "poll-results",
+    "name": "Poll Results Reveal",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "prediction-scorecard",
+    "name": "Prediction Scorecard",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "price-target-ladder",
+    "name": "Price Target Ladder",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "term-of-the-day",
+    "name": "Term of the Day",
+    "file": "engagement-deepdive.js"
+  },
+  {
+    "id": "buyback-card",
+    "name": "Buyback Announcement",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "endscreen-dual",
+    "name": "Endscreen (2 Videos)",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "gdp-leaderboard",
+    "name": "GDP Growth Leaderboard",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "geo-risk",
+    "name": "Geopolitical Risk Meter",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "global-cpi",
+    "name": "Global CPI Comparison",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "guidance-consensus",
+    "name": "Guidance vs Consensus",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "milestone",
+    "name": "Milestone Celebration",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "policy-impact",
+    "name": "Policy → Sectors Impact",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "rate-path",
+    "name": "Rate Path Tracker",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "recession-gauge",
+    "name": "Recession Probability",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "sources-strip",
+    "name": "Sources & Credits",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "week-ahead",
+    "name": "Week Ahead Watchlist",
+    "file": "final-twelve.js"
+  },
+  {
+    "id": "area-chart",
+    "name": "Area Chart Reveal",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "bar-chart",
+    "name": "Bar Chart Reveal",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "candlestick-chart",
+    "name": "Candlestick Chart",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "donut-chart",
+    "name": "Donut Chart",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "horizontal-bar",
+    "name": "Horizontal Bar Chart",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "line-chart",
+    "name": "Line Chart Reveal",
+    "file": "finance-charts.js"
+  },
+  {
+    "id": "dual-kpi",
+    "name": "Dual KPI Cards",
+    "file": "finance-kpi.js"
+  },
+  {
+    "id": "kpi-counter",
+    "name": "KPI Counter",
+    "file": "finance-kpi.js"
+  },
+  {
+    "id": "target-milestone",
+    "name": "Target Milestone",
+    "file": "finance-kpi.js"
+  },
+  {
+    "id": "crypto-sparkline",
+    "name": "Crypto Sparkline",
+    "file": "finance-metrics.js"
+  },
+  {
+    "id": "stock-ticker",
+    "name": "Stock Ticker Card",
+    "file": "finance-metrics.js"
+  },
+  {
+    "id": "waterfall-pl",
+    "name": "Waterfall P&L",
+    "file": "finance-metrics.js"
+  },
+  {
+    "id": "central-bank-liquidity-swap-lines",
+    "name": "CB Liquidity Swap Lines",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "chokepoint-insurance-war-risk",
+    "name": "War Risk Insurance Spike",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "critical-mineral-defense-stockpile",
+    "name": "Defense Mineral Stockpile",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "executive-memo-callout",
+    "name": "Executive Memo Callout",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "export-control-entity-list",
+    "name": "Export Control Entity List",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "manifesto-bullet-reveal",
+    "name": "Manifesto Bullet Reveal",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "multipolar-trade-corridor",
+    "name": "Multipolar Trade Corridor",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "petrodollar-settlement-split",
+    "name": "Petrodollar Settlement Split",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "pull-quote-focus",
+    "name": "Pull Quote Focus",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "shadow-tanker-fleet-tracker",
+    "name": "Shadow Tanker Fleet",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "stat-with-editorial-context",
+    "name": "Stat with Editorial Context",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "strategic-petroleum-reserve-drain",
+    "name": "SPR Drain",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "sovereign-wealth-fund-asset-allocation",
+    "name": "SWF Asset Allocation",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "swift-clearing-bypass",
+    "name": "SWIFT Clearing Bypass",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "timeline-milestone-bullets",
+    "name": "Timeline Milestone Bullets",
+    "file": "geopolitics-editorial.js"
+  },
+  {
+    "id": "brics-g7",
+    "name": "BRICS vs G7 GDP",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "dxy-radar",
+    "name": "Dollar Strength Radar",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "fii-flows",
+    "name": "FII Flow Tracker",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "gold-reserves",
+    "name": "Central Bank Gold Buy",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "oil-inflation-tax",
+    "name": "Oil Import Squeeze",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "tariff-impact",
+    "name": "Tariff Price Ladder",
+    "file": "global-trade.js"
+  },
+  {
+    "id": "audit-checklist-inspection",
+    "name": "Audit Checklist Inspection",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "chapter-act-title-card",
+    "name": "Chapter Act Title Card",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "core-takeaway-banner",
+    "name": "Core Takeaway Banner",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "cross-examination-contrast",
+    "name": "Cross Examination Contrast",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "editorial-definition-card",
+    "name": "Editorial Definition Card",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "executive-bio-profile",
+    "name": "Executive Bio Profile",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "fact-vs-myth-flipper",
+    "name": "Fact vs Myth Flipper",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "headline-cascade-fader",
+    "name": "Headline Cascade Fader",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "insider-whistleblower-excerpt",
+    "name": "Insider Whistleblower Excerpt",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "keyword-cloud-pulse",
+    "name": "Keyword Cloud Pulse",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "kinetic-statement-slam",
+    "name": "Kinetic Statement Slam",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "number-headline-combo",
+    "name": "Number Headline Combo",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "quote-attribution-spotlight",
+    "name": "Quote Attribution Spotlight",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "regulatory-fine-print-reveal",
+    "name": "Regulatory Fine Print Reveal",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "rhetorical-question-hook",
+    "name": "Rhetorical Question Hook",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "stat-counter-with-narrative",
+    "name": "Stat Counter with Narrative",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "thesis-breakdown-card",
+    "name": "Thesis Breakdown Card",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "three-act-narrative-card",
+    "name": "Three-Act Narrative Card",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "two-sided-argument-slider",
+    "name": "Two-Sided Argument Slider",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "verdict-stamp-card",
+    "name": "Verdict Stamp Card",
+    "file": "kinetic-typography.js"
+  },
+  {
+    "id": "unemployment-phillips",
+    "name": "Labor Market Dashboard",
+    "file": "labor-market.js"
+  },
+  {
+    "id": "debt-to-gdp-compounder",
+    "name": "Debt-to-GDP Compounder",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "fiscal-dominance-scale",
+    "name": "Fiscal Dominance Scale",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "foreign-exchange-reserve-pie",
+    "name": "FX Reserve Composition",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "gold-repatriation-flight",
+    "name": "Gold Repatriation Flight",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "greshams-law-displacement",
+    "name": "Gresham's Law Displacement",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "inflation-components-basket",
+    "name": "Inflation Components Basket",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "interest-expense-budget-takeover",
+    "name": "Interest Expense Takeover",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "kinetic-split-screen-clash",
+    "name": "Kinetic Split Screen Clash",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "liquidity-multiplier-funnel",
+    "name": "Liquidity Multiplier Funnel",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "petrodollar-recycling-loop",
+    "name": "Petrodollar Recycling Loop",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "quantitative-tightening-clock",
+    "name": "QT Balance Sheet Clock",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "real-yield-anchor",
+    "name": "Real Yield Anchor",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "seigniorage-money-printer",
+    "name": "Seigniorage Money Printer",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "single-word-impact-pulse",
+    "name": "Single Word Impact Pulse",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "sovereign-default-haircut-meter",
+    "name": "Sovereign Default Haircut",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "speed-reader-rsvp",
+    "name": "Speed Reader RSVP",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "staggered-kinetic-staircase",
+    "name": "Staggered Kinetic Staircase",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "taylor-rule-gauge",
+    "name": "Taylor Rule Gauge",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "wage-price-spiral-staircase",
+    "name": "Wage-Price Spiral Staircase",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "word-strike-replacement",
+    "name": "Word Strike Replacement",
+    "file": "macro-kinetic.js"
+  },
+  {
+    "id": "cpi-inflation-breakdown",
+    "name": "CPI Inflation Breakdown",
+    "file": "macro-policy.js"
+  },
+  {
+    "id": "fed-rate-gauge",
+    "name": "FOMC Rate Probability",
+    "file": "macro-policy.js"
+  },
+  {
+    "id": "liquidity-tank",
+    "name": "Fed Balance Sheet Tank",
+    "file": "macro-policy.js"
+  },
+  {
+    "id": "us-debt-clock",
+    "name": "US Debt Clock",
+    "file": "macro-policy.js"
+  },
+  {
+    "id": "yield-curve-inversion",
+    "name": "Yield Curve 2Y/10Y",
+    "file": "macro-policy.js"
+  },
+  {
+    "id": "bond-yield-board",
+    "name": "Bond Yield Board",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "central-bank-board",
+    "name": "Central Bank Rates",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "commodities-board",
+    "name": "Commodities Board",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "crypto-board",
+    "name": "Crypto Board",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "earnings-week",
+    "name": "Earnings Week Calendar",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "ex-dividend",
+    "name": "Ex-Dividend Week",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "fx-dashboard",
+    "name": "FX Dashboard",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "futures-strip",
+    "name": "Futures Strip",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "ipo-radar",
+    "name": "IPO Radar",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "sector-treemap",
+    "name": "Sector Treemap",
+    "file": "market-boards.js"
+  },
+  {
+    "id": "breaking-news",
+    "name": "Breaking News",
+    "file": "marketing.js"
+  },
+  {
+    "id": "cta-outro",
+    "name": "CTA Outro",
+    "file": "marketing.js"
+  },
+  {
+    "id": "table",
+    "name": "Data Table",
+    "file": "marketing.js"
+  },
+  {
+    "id": "social-follow",
+    "name": "Social Follow",
+    "file": "marketing.js"
+  },
+  {
+    "id": "stats-grid",
+    "name": "Stats Grid",
+    "file": "marketing.js"
+  },
+  {
+    "id": "subscribe-bell",
+    "name": "Subscribe Bell",
+    "file": "marketing.js"
+  },
+  {
+    "id": "timeline",
+    "name": "Timeline",
+    "file": "marketing.js"
+  },
+  {
+    "id": "boardroom-minutes-excerpt",
+    "name": "Boardroom Minutes Excerpt",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "bond-convexity-cliff",
+    "name": "Bond Convexity Cliff",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "cross-asset-correlation-matrix",
+    "name": "Cross-Asset Correlation Matrix",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "currency-peg-pressure-band",
+    "name": "Currency Peg Pressure Band",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "dark-pool-volume-split",
+    "name": "Dark Pool Volume Split",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "etf-creation-redemption-basket",
+    "name": "ETF Creation/Redemption",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "gamma-squeeze-accelerator",
+    "name": "Gamma Squeeze Accelerator",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "leaked-email-chain",
+    "name": "Leaked Email Chain",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "liquidity-vacuum-drop",
+    "name": "Liquidity Vacuum Drop",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "order-book-depth-ladder",
+    "name": "Order Book Depth Ladder",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "put-call-ratio-dial",
+    "name": "Put/Call Ratio Dial",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "redacted-declassification",
+    "name": "Redacted Declassification",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "repo-haircut-discount",
+    "name": "Repo Haircut Discount",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "settlement-fail-tracker",
+    "name": "Settlement Fail Tracker",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "short-interest-float-tank",
+    "name": "Short Interest Float Tank",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "subpoena-evidence-tag",
+    "name": "Subpoena Evidence Tag",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "tri-party-repo-clearing",
+    "name": "Tri-Party Repo Clearing",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "vix-term-structure",
+    "name": "VIX Term Structure",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "whistleblower-deposition-quote",
+    "name": "Whistleblower Deposition",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "yield-curve-morpher",
+    "name": "Yield Curve Morpher",
+    "file": "markets-investigative.js"
+  },
+  {
+    "id": "analogy-card",
+    "name": "Analogy Card",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "daily-edition",
+    "name": "Daily Edition Card",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "event-countdown",
+    "name": "Event Countdown",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "headline-stack",
+    "name": "Headline Stack",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "history-timeline",
+    "name": "History Timeline",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "how-it-works",
+    "name": "How It Works",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "know-dont-know",
+    "name": "Know / Don't Know",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "opening-bell",
+    "name": "Opening Bell",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "then-vs-now",
+    "name": "Then vs Now",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "three-things",
+    "name": "3 Things Today",
+    "file": "openers-storytelling.js"
+  },
+  {
+    "id": "chapter-countdown",
+    "name": "Chapter Progress Bar",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "citation-card",
+    "name": "Source Citation Card",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "headline-ticker",
+    "name": "Breaking Headline Ribbon",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "myth-reality",
+    "name": "Myth vs Reality",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "poll-prompt",
+    "name": "Community Poll Card",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "subscribe-endscreen",
+    "name": "Subscribe Endscreen",
+    "file": "storytelling.js"
+  },
+  {
+    "id": "ai-token-generation-energy-cost",
+    "name": "AI Token Energy Cost",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "battery-gigafactory-capacity",
+    "name": "Gigafactory Capacity",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "the-bottom-line-summary",
+    "name": "Bottom Line Summary",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "cloud-capex-depreciation-cliff",
+    "name": "CapEx Depreciation Cliff",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "the-counter-intuitive-truth",
+    "name": "Counter-Intuitive Truth",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "data-center-pue-efficiency",
+    "name": "Data Center PUE",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "gpu-memory-bandwidth-bottleneck",
+    "name": "GPU Memory Wall",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "grid-frequency-stability-meter",
+    "name": "Grid Frequency Meter",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "high-na-euv-lithography-path",
+    "name": "High-NA EUV Lithography",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "investigative-question-prompt",
+    "name": "Investigative Question Prompt",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "liquid-immersion-vs-cold-plate",
+    "name": "Immersion vs Cold Plate",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "myth-busting-red-stamp",
+    "name": "Myth Busting Stamp",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "nuclear-smr-datacenter-power",
+    "name": "Nuclear SMR Datacenter",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "quantum-qubit-coherence-time",
+    "name": "Quantum Coherence Time",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "rare-earth-refining-monopoly",
+    "name": "Rare Earth Refining Monopoly",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "the-silent-risk-warning",
+    "name": "Silent Risk Warning",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "silicon-interposer-micro-bridge",
+    "name": "Silicon Interposer Bridge",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "telecom-subsea-capacity-terabits",
+    "name": "Subsea Cable Capacity",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "transistor-nanometer-shrink",
+    "name": "Transistor Nanometer Shrink",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "wafer-yield-loss-heat-map",
+    "name": "Wafer Yield Heat Map",
+    "file": "tech-narrative.js"
+  },
+  {
+    "id": "bullet-list",
+    "name": "Bullet List Reveal",
+    "file": "typography.js"
+  },
+  {
+    "id": "banner",
+    "name": "Insight Banner",
+    "file": "typography.js"
+  },
+  {
+    "id": "lower-third",
+    "name": "Lower Third",
+    "file": "typography.js"
+  },
+  {
+    "id": "numbered-list",
+    "name": "Numbered List",
+    "file": "typography.js"
+  },
+  {
+    "id": "quote-card",
+    "name": "Quote Card",
+    "file": "typography.js"
+  },
+  {
+    "id": "section-header",
+    "name": "Section Header",
+    "file": "typography.js"
+  },
+  {
+    "id": "title-card",
+    "name": "Big Title Intro",
+    "file": "typography.js"
+  },
+  {
+    "id": "tweet-card",
+    "name": "Social Post Card",
+    "file": "typography.js"
+  },
+  {
+    "id": "fear-greed-gauge",
+    "name": "Fear & Greed Index",
+    "file": "wall-street.js"
+  },
+  {
+    "id": "market-breadth",
+    "name": "S&P 500 Breadth",
+    "file": "wall-street.js"
+  },
+  {
+    "id": "nasdaq-liquidity",
+    "name": "24hr Liquidity Curve",
+    "file": "wall-street.js"
+  },
+  {
+    "id": "sector-heatmap",
+    "name": "Sector Heatmap",
+    "file": "wall-street.js"
+  },
+  {
+    "id": "short-squeeze",
+    "name": "Short Squeeze Radar",
+    "file": "wall-street.js"
+  },
+  {
+    "id": "vix-spike",
+    "name": "VIX Panic Meter",
+    "file": "wall-street.js"
+  }
+]

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MotionForge Studio — Template-based Motion Graphics</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-500-normal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-600-normal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-700-normal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-800-normal.css">
+
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/controls.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div class="brand-badge">MF</div>
+      <div>
+        <h1>MotionForge Studio</h1>
+        <p>Template-based motion graphics for business &amp; finance videos</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="hint-pill">MP4 export • No audio • Template-driven</div>
+      <button id="snapshotBtn" class="btn">PNG Snapshot</button>
+      <button id="exportBtn" class="btn primary">Export MP4</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar left">
+      <div class="panel-title">
+        <span>Templates</span>
+        <span class="count-badge" id="templateCount">0</span>
+      </div>
+      <div class="search">
+        <input id="templateSearch" type="text" placeholder="Search templates...">
+      </div>
+      <div id="templateList"></div>
+    </aside>
+
+    <section class="stage">
+      <div class="canvas-wrap">
+        <div class="stage-tag" id="stageTag">Template</div>
+        <canvas id="preview" width="1920" height="1080"></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="playBtn" class="btn">Pause</button>
+        <input id="timeline" type="range" min="0" max="1000" step="1" value="0">
+        <div class="time-label" id="timeLabel">0.00 / 4.00s</div>
+      </div>
+    </section>
+
+    <aside class="sidebar right">
+      <div class="panel-title">Template Properties</div>
+      <div id="propsForm"></div>
+
+      <div class="divider"></div>
+
+      <div class="panel-title small">Output Settings</div>
+
+      <div class="field">
+        <label for="resolutionSelect">Resolution</label>
+        <select id="resolutionSelect">
+          <option value="1920x1080" selected>1920 × 1080 — YouTube</option>
+          <option value="1080x1920">1080 × 1920 — Shorts / Reels</option>
+          <option value="1280x720">1280 × 720 — Light export</option>
+          <option value="1080x1080">1080 × 1080 — Square</option>
+        </select>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="durationInput">Duration (sec)</label>
+          <input id="durationInput" type="number" min="1" max="20" step="0.5" value="4">
+        </div>
+        <div class="field">
+          <label for="fpsSelect">Frame rate</label>
+          <select id="fpsSelect">
+            <option value="30" selected>30 fps</option>
+            <option value="60">60 fps</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="checkbox-row">
+        <label for="showLogoInput">Show logo watermark</label>
+        <input id="showLogoInput" type="checkbox">
+      </div>
+
+      <div class="field">
+        <label for="logoInput">Logo image</label>
+        <input id="logoInput" type="file" accept="image/*">
+      </div>
+
+      <div class="checkbox-row">
+        <label for="audioFeedbackInput">UI sound feedback</label>
+        <input id="audioFeedbackInput" type="checkbox" checked>
+      </div>
+
+      <div class="mini-note">
+        Export uses browser WebCodecs + mp4-muxer when available. If your browser does not support MP4 muxing, it falls back to MediaRecorder.
+      </div>
+    </aside>
+  </main>
+</div>
+
+<div id="exportOverlay">
+  <div class="export-card">
+    <div class="export-title">
+      <div class="spinner"></div>
+      <div id="exportTitle">Rendering video</div>
+    </div>
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+    <div id="exportText">Preparing...</div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

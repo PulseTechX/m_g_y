@@ -1,0 +1,6572 @@
+{
+  "total": 336,
+  "tierCounts": {
+    "Tier 2: Solid Production Ready": 83,
+    "Tier 3: Moderate / Repetitive Styling": 112,
+    "Tier 4: Basic / Repetitive / Needs Major Overhaul": 117,
+    "Tier 1: Top-Tier Broadcast Quality": 24
+  },
+  "templates": [
+    {
+      "id": "causality-domino-chain",
+      "name": "Causality Domino Chain",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch1.js",
+      "lines": 119,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "trade-route-divert",
+      "name": "Trade Route Divert Map",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch1.js",
+      "lines": 131,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "chiplet-exploded",
+      "name": "Chiplet Exploded View",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch1.js",
+      "lines": 92,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "iceberg-risk",
+      "name": "Iceberg Shadow Risk",
+      "category": "Economic Concepts",
+      "file": "documentary-batch1.js",
+      "lines": 119,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fed-statement-diff",
+      "name": "Fed Statement Redline",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch1.js",
+      "lines": 103,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquidity-pipes",
+      "name": "Liquidity Conduit Pipes",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch1.js",
+      "lines": 142,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "feedback-loop",
+      "name": "Vicious Feedback Loop",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch1.js",
+      "lines": 118,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "memory-bus-highway",
+      "name": "Memory Bus Highway",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch1.js",
+      "lines": 97,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "court-docket",
+      "name": "Court Docket Ruling",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch1.js",
+      "lines": 144,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "k-shaped-divergence",
+      "name": "K-Shaped Divergence",
+      "category": "Economic Concepts",
+      "file": "documentary-batch1.js",
+      "lines": 128,
+      "segCount": 6,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sponge-saturation",
+      "name": "Sponge Saturation Tank",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch2.js",
+      "lines": 144,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "t-account",
+      "name": "Balance Sheet T-Account",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch2.js",
+      "lines": 133,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "seniority-stack",
+      "name": "Liquidation Seniority Stack",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch2.js",
+      "lines": 108,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "margin-call-cascade",
+      "name": "Margin Call Cascade",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch2.js",
+      "lines": 125,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "settlement-chokepoint",
+      "name": "Settlement Chokepoint",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch2.js",
+      "lines": 105,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "monopoly-radar",
+      "name": "Monopoly Node Radar",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch2.js",
+      "lines": 106,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sanctions-curtain",
+      "name": "Sanctions Iron Curtain",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch2.js",
+      "lines": 112,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "subsea-cable",
+      "name": "Subsea Cable Highway",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch2.js",
+      "lines": 114,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "energy-pipeline",
+      "name": "Energy Pipeline Network",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch2.js",
+      "lines": 125,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "tariff-ladder",
+      "name": "Tariff Escalation Ladder",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch2.js",
+      "lines": 107,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "shadow-bank",
+      "name": "Shadow Bank Intermediary",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch3.js",
+      "lines": 103,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fx-swap-loop",
+      "name": "FX Swap Dollar Loop",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch3.js",
+      "lines": 107,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "credit-multiplier",
+      "name": "Credit Creation Multiplier",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch3.js",
+      "lines": 101,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "run-on-bank",
+      "name": "Run on the Bank Gauge",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch3.js",
+      "lines": 116,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bloc-polarizer",
+      "name": "Sovereign Bloc Polarizer",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch3.js",
+      "lines": 103,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "mineral-globe",
+      "name": "Mineral Concentration Globe",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch3.js",
+      "lines": 127,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "aid-capital-flow",
+      "name": "Sovereign Capital Flow",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch3.js",
+      "lines": 107,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "reserve-crosshair",
+      "name": "Reserve Days Crosshair",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch3.js",
+      "lines": 98,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sec-10k-highlighter",
+      "name": "SEC 10-K Risk Highlighter",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch3.js",
+      "lines": 131,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dual-mandate",
+      "name": "Dual Mandate Scale",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch3.js",
+      "lines": 126,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "executive-order-seal",
+      "name": "Executive Order Seal",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch4.js",
+      "lines": 109,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "antitrust-market-share-pie",
+      "name": "Antitrust Market Share Pie",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch4.js",
+      "lines": 108,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "hawk-dove-scale",
+      "name": "Central Banker Hawk-Dove Scale",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch4.js",
+      "lines": 87,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "lobbying-funnel",
+      "name": "Lobbying Capital Funnel",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch4.js",
+      "lines": 114,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "patent-moat-shield",
+      "name": "Patent Moat Shield",
+      "category": "Regulatory & Law",
+      "file": "documentary-batch4.js",
+      "lines": 108,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquidity-trap-drain",
+      "name": "Liquidity Trap Drain",
+      "category": "Economic Concepts",
+      "file": "documentary-batch4.js",
+      "lines": 128,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cantillon-pyramid",
+      "name": "Cantillon Effect Pyramid",
+      "category": "Economic Concepts",
+      "file": "documentary-batch4.js",
+      "lines": 103,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "flywheel-accelerator",
+      "name": "Flywheel Accelerator",
+      "category": "Economic Concepts",
+      "file": "documentary-batch4.js",
+      "lines": 111,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "moral-hazard-net",
+      "name": "Moral Hazard Safety Net",
+      "category": "Economic Concepts",
+      "file": "documentary-batch4.js",
+      "lines": 108,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "shrinkflation-scanner",
+      "name": "Shrinkflation Scanner",
+      "category": "Economic Concepts",
+      "file": "documentary-batch4.js",
+      "lines": 123,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "deal-structure-pie",
+      "name": "LBO Capital Stack",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 83,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "debt-service-coverage-gauge",
+      "name": "Debt Service Coverage Ratio",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 107,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "revenue-mix-treemap",
+      "name": "Revenue Mix Treemap",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 95,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "insider-dump-alert",
+      "name": "Insider Dump Alert",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 93,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "free-cash-flow-burn-clock",
+      "name": "Free Cash Flow Burn Clock",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 92,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "supply-chain-single-point-failure",
+      "name": "Supply Chain Chokepoint",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 115,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "unit-economics-breakdown",
+      "name": "Unit Economics Waterfall",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 101,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "activist-investor-siege",
+      "name": "Activist Investor Siege",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 111,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "capex-vs-depreciation-gap",
+      "name": "CapEx vs Depreciation Gap",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 113,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "merger-synergy-matrix",
+      "name": "Merger Synergy Matrix",
+      "category": "Corporate Intelligence",
+      "file": "documentary-batch5.js",
+      "lines": 102,
+      "segCount": 5,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "historical-parallel-split",
+      "name": "Historical Parallel Split",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 152,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "crisis-phase-stepper",
+      "name": "Crisis Phase Stepper",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 115,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "event-ripple-chronometer",
+      "name": "Event Ripple Chronometer",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 108,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "market-regime-matrix",
+      "name": "Market Regime Matrix",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 118,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "yield-curve-reversion-history",
+      "name": "Yield Curve Reversion History",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 106,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquidation-cascade-meter",
+      "name": "Liquidation Cascade Meter",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 91,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "policy-lag-ruler",
+      "name": "Policy Lag Ruler",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 128,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bubble-anatomy-curve",
+      "name": "Bubble Anatomy Curve",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 130,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "causality-domino-chain-b6",
+      "name": "Causality Domino Chain (Contagion)",
+      "category": "Crisis Anatomy",
+      "file": "documentary-batch6.js",
+      "lines": 116,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "iceberg-shadow-risk",
+      "name": "Iceberg Shadow Risk",
+      "category": "Economic Concepts",
+      "file": "documentary-batch6.js",
+      "lines": 123,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "vicious-feedback-loop",
+      "name": "Vicious Feedback Loop",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch7.js",
+      "lines": 131,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "waterfall-seniority-stack",
+      "name": "Capital Structure Waterfall",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch7.js",
+      "lines": 106,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "margin-call-cascade-b7",
+      "name": "Margin Call Cascade (Deleveraging)",
+      "category": "Financial Plumbing",
+      "file": "documentary-batch7.js",
+      "lines": 99,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "trade-route-divert-map",
+      "name": "Trade Route Divert Map",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch7.js",
+      "lines": 124,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sanctions-iron-curtain",
+      "name": "Sanctions Iron Curtain",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch7.js",
+      "lines": 108,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "tariff-escalation-ladder",
+      "name": "Tariff Escalation Ladder",
+      "category": "Geopolitics & Supply Chains",
+      "file": "documentary-batch7.js",
+      "lines": 104,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "3d-chiplet-exploded-view",
+      "name": "3D Chiplet Exploded View",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch7.js",
+      "lines": 81,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "memory-bus-highway-b7",
+      "name": "Memory Bus Highway (Bandwidth)",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch7.js",
+      "lines": 114,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "datacenter-thermal-cooling",
+      "name": "Datacenter Thermal Cooling",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch7.js",
+      "lines": 105,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "inference-cost-collapse",
+      "name": "Inference Cost Collapse",
+      "category": "Hardware & Silicon",
+      "file": "documentary-batch7.js",
+      "lines": 120,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "kinetic-statement-slam",
+      "name": "Kinetic Statement Slam",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 76,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "thesis-breakdown-card",
+      "name": "Thesis Breakdown Card",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 92,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "editorial-definition-card",
+      "name": "Editorial Definition Card",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 94,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "quote-attribution-spotlight",
+      "name": "Quote Attribution Spotlight",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 91,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cross-examination-contrast",
+      "name": "Cross Examination Contrast",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 106,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "regulatory-fine-print-reveal",
+      "name": "Regulatory Fine Print Reveal",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 94,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "verdict-stamp-card",
+      "name": "Verdict Stamp Card",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 85,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "keyword-cloud-pulse",
+      "name": "Keyword Cloud Pulse",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 56,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "rhetorical-question-hook",
+      "name": "Rhetorical Question Hook",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 72,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "two-sided-argument-slider",
+      "name": "Two-Sided Argument Slider",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 96,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "three-act-narrative-card",
+      "name": "Three-Act Narrative Card",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 89,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "number-headline-combo",
+      "name": "Number Headline Combo",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 61,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "audit-checklist-inspection",
+      "name": "Audit Checklist Inspection",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 85,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "headline-cascade-fader",
+      "name": "Headline Cascade Fader",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 69,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "insider-whistleblower-excerpt",
+      "name": "Insider Whistleblower Excerpt",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 73,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "core-takeaway-banner",
+      "name": "Core Takeaway Banner",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 61,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fact-vs-myth-flipper",
+      "name": "Fact vs Myth Flipper",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 78,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "stat-counter-with-narrative",
+      "name": "Stat Counter with Narrative",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 65,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "executive-bio-profile",
+      "name": "Executive Bio Profile",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 98,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "chapter-act-title-card",
+      "name": "Chapter Act Title Card",
+      "category": "Kinetic Typography",
+      "file": "kinetic-typography.js",
+      "lines": 94,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "order-book-depth-ladder",
+      "name": "Order Book Depth Ladder",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 99,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dark-pool-volume-split",
+      "name": "Dark Pool Volume Split",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 63,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gamma-squeeze-accelerator",
+      "name": "Gamma Squeeze Accelerator",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 95,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "short-interest-float-tank",
+      "name": "Short Interest Float Tank",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 93,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "yield-curve-morpher",
+      "name": "Yield Curve Morpher",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 91,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "tri-party-repo-clearing",
+      "name": "Tri-Party Repo Clearing",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 79,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "repo-haircut-discount",
+      "name": "Repo Haircut Discount",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 94,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "vix-term-structure",
+      "name": "VIX Term Structure",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 69,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cross-asset-correlation-matrix",
+      "name": "Cross-Asset Correlation Matrix",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 73,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquidity-vacuum-drop",
+      "name": "Liquidity Vacuum Drop",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 74,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "put-call-ratio-dial",
+      "name": "Put/Call Ratio Dial",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 59,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "bond-convexity-cliff",
+      "name": "Bond Convexity Cliff",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 45,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "etf-creation-redemption-basket",
+      "name": "ETF Creation/Redemption",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 79,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "settlement-fail-tracker",
+      "name": "Settlement Fail Tracker",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 54,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "currency-peg-pressure-band",
+      "name": "Currency Peg Pressure Band",
+      "category": "Markets & Derivatives",
+      "file": "markets-investigative.js",
+      "lines": 84,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "leaked-email-chain",
+      "name": "Leaked Email Chain",
+      "category": "Investigative",
+      "file": "markets-investigative.js",
+      "lines": 84,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "redacted-declassification",
+      "name": "Redacted Declassification",
+      "category": "Investigative",
+      "file": "markets-investigative.js",
+      "lines": 67,
+      "segCount": 4,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "subpoena-evidence-tag",
+      "name": "Subpoena Evidence Tag",
+      "category": "Investigative",
+      "file": "markets-investigative.js",
+      "lines": 69,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "boardroom-minutes-excerpt",
+      "name": "Boardroom Minutes Excerpt",
+      "category": "Investigative",
+      "file": "markets-investigative.js",
+      "lines": 72,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "whistleblower-deposition-quote",
+      "name": "Whistleblower Deposition",
+      "category": "Investigative",
+      "file": "markets-investigative.js",
+      "lines": 81,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "debt-to-gdp-compounder",
+      "name": "Debt-to-GDP Compounder",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 89,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "quantitative-tightening-clock",
+      "name": "QT Balance Sheet Clock",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 79,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "petrodollar-recycling-loop",
+      "name": "Petrodollar Recycling Loop",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 88,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "taylor-rule-gauge",
+      "name": "Taylor Rule Gauge",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 99,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "inflation-components-basket",
+      "name": "Inflation Components Basket",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 59,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "seigniorage-money-printer",
+      "name": "Seigniorage Money Printer",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 46,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "greshams-law-displacement",
+      "name": "Gresham's Law Displacement",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 52,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sovereign-default-haircut-meter",
+      "name": "Sovereign Default Haircut",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 54,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "real-yield-anchor",
+      "name": "Real Yield Anchor",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 44,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "foreign-exchange-reserve-pie",
+      "name": "FX Reserve Composition",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 59,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquidity-multiplier-funnel",
+      "name": "Liquidity Multiplier Funnel",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 50,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "wage-price-spiral-staircase",
+      "name": "Wage-Price Spiral Staircase",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 44,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "interest-expense-budget-takeover",
+      "name": "Interest Expense Takeover",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 57,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gold-repatriation-flight",
+      "name": "Gold Repatriation Flight",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 65,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fiscal-dominance-scale",
+      "name": "Fiscal Dominance Scale",
+      "category": "Macro & Sovereign Debt",
+      "file": "macro-kinetic.js",
+      "lines": 55,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "single-word-impact-pulse",
+      "name": "Single Word Impact Pulse",
+      "category": "Kinetic Slams",
+      "file": "macro-kinetic.js",
+      "lines": 46,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "staggered-kinetic-staircase",
+      "name": "Staggered Kinetic Staircase",
+      "category": "Kinetic Slams",
+      "file": "macro-kinetic.js",
+      "lines": 43,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "word-strike-replacement",
+      "name": "Word Strike Replacement",
+      "category": "Kinetic Slams",
+      "file": "macro-kinetic.js",
+      "lines": 62,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "speed-reader-rsvp",
+      "name": "Speed Reader RSVP",
+      "category": "Kinetic Slams",
+      "file": "macro-kinetic.js",
+      "lines": 58,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "kinetic-split-screen-clash",
+      "name": "Kinetic Split Screen Clash",
+      "category": "Kinetic Slams",
+      "file": "macro-kinetic.js",
+      "lines": 60,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "lbo-debt-engineering-stack",
+      "name": "LBO Debt Engineering Stack",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 72,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "debt-covenant-tripwire",
+      "name": "Debt Covenant Tripwire",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 80,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "saas-magic-number-card",
+      "name": "SaaS Magic Number Card",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 66,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "ebitda-add-back-dissector",
+      "name": "EBITDA Add-Back Dissector",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 73,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dividend-payout-danger-zone",
+      "name": "Dividend Payout Danger Zone",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 62,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "goodwill-impairment-write-down",
+      "name": "Goodwill Impairment",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 64,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "working-capital-cash-conversion-cycle",
+      "name": "Cash Conversion Cycle",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 58,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "share-count-dilution-ladder",
+      "name": "Share Count Dilution",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 56,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "golden-parachute-executive-payout",
+      "name": "Golden Parachute Payout",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 45,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "spin-off-carve-out-tree",
+      "name": "Spin-Off Carve-Out Tree",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 65,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "corporate-bond-yield-spread",
+      "name": "Corporate Bond Yield Spread",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 49,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "unit-margin-cost-stack",
+      "name": "Unit Margin Cost Stack",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 49,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "burn-rate-runway-countdown",
+      "name": "Burn Rate Runway Countdown",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 50,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "activist-hedge-fund-campaign",
+      "name": "Activist Fund Campaign",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 46,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "enterprise-value-bridge",
+      "name": "Enterprise Value Bridge",
+      "category": "Corporate Finance",
+      "file": "corporate-logic.js",
+      "lines": 67,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "premises-to-conclusion-logic",
+      "name": "Premises to Conclusion",
+      "category": "Logic Frameworks",
+      "file": "corporate-logic.js",
+      "lines": 72,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "if-then-conditional-card",
+      "name": "IF → THEN Conditional",
+      "category": "Logic Frameworks",
+      "file": "corporate-logic.js",
+      "lines": 74,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "the-three-rules-list",
+      "name": "The Three Rules List",
+      "category": "Logic Frameworks",
+      "file": "corporate-logic.js",
+      "lines": 48,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "four-pillar-matrix",
+      "name": "Four Pillar Matrix",
+      "category": "Logic Frameworks",
+      "file": "corporate-logic.js",
+      "lines": 55,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cause-and-effect-split-card",
+      "name": "Cause & Effect Split",
+      "category": "Logic Frameworks",
+      "file": "corporate-logic.js",
+      "lines": 67,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "transistor-nanometer-shrink",
+      "name": "Transistor Nanometer Shrink",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 75,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "high-na-euv-lithography-path",
+      "name": "High-NA EUV Lithography",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 97,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "silicon-interposer-micro-bridge",
+      "name": "Silicon Interposer Bridge",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 84,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "ai-token-generation-energy-cost",
+      "name": "AI Token Energy Cost",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 69,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "data-center-pue-efficiency",
+      "name": "Data Center PUE",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 69,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "nuclear-smr-datacenter-power",
+      "name": "Nuclear SMR Datacenter",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 76,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gpu-memory-bandwidth-bottleneck",
+      "name": "GPU Memory Wall",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 64,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "wafer-yield-loss-heat-map",
+      "name": "Wafer Yield Heat Map",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 64,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "liquid-immersion-vs-cold-plate",
+      "name": "Immersion vs Cold Plate",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 66,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "grid-frequency-stability-meter",
+      "name": "Grid Frequency Meter",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 72,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "battery-gigafactory-capacity",
+      "name": "Gigafactory Capacity",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 34,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cloud-capex-depreciation-cliff",
+      "name": "CapEx Depreciation Cliff",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 55,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "rare-earth-refining-monopoly",
+      "name": "Rare Earth Refining Monopoly",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 53,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "quantum-qubit-coherence-time",
+      "name": "Quantum Coherence Time",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 41,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "telecom-subsea-capacity-terabits",
+      "name": "Subsea Cable Capacity",
+      "category": "Tech & Semiconductors",
+      "file": "tech-narrative.js",
+      "lines": 52,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "investigative-question-prompt",
+      "name": "Investigative Question Prompt",
+      "category": "Narrative Hooks",
+      "file": "tech-narrative.js",
+      "lines": 63,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "the-counter-intuitive-truth",
+      "name": "Counter-Intuitive Truth",
+      "category": "Narrative Hooks",
+      "file": "tech-narrative.js",
+      "lines": 65,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "the-bottom-line-summary",
+      "name": "Bottom Line Summary",
+      "category": "Narrative Hooks",
+      "file": "tech-narrative.js",
+      "lines": 51,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "myth-busting-red-stamp",
+      "name": "Myth Busting Stamp",
+      "category": "Narrative Hooks",
+      "file": "tech-narrative.js",
+      "lines": 48,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "the-silent-risk-warning",
+      "name": "Silent Risk Warning",
+      "category": "Narrative Hooks",
+      "file": "tech-narrative.js",
+      "lines": 60,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "mortgage-rate-lock-in-golden-handcuffs",
+      "name": "Mortgage Rate Lock-In",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 78,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "affordability-gap-divergence",
+      "name": "Affordability Gap Divergence",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 78,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "rent-vs-own-monthly-spread",
+      "name": "Rent vs Own Spread",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 60,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "credit-score-migration-curve",
+      "name": "Credit Score Migration",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 66,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "student-loan-payment-resumption",
+      "name": "Student Loan Resumption",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 35,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "credit-card-minimum-payment-trap",
+      "name": "Min Payment Trap",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 42,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "regional-bank-cre-exposure-ratio",
+      "name": "Regional Bank CRE Exposure",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 56,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "real-wage-inflation-erosion",
+      "name": "Real Wage Erosion",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 45,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "layoff-severance-runway",
+      "name": "Layoff Severance Runway",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 56,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gig-economy-dual-jobholder-tracker",
+      "name": "Dual Jobholder Tracker",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 40,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "subprime-auto-repossession-spike",
+      "name": "Auto Repossession Spike",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 35,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "consumer-sentiment-vs-hard-data",
+      "name": "Sentiment vs Hard Data",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 57,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "commercial-lease-expiration-cliff",
+      "name": "Lease Expiration Cliff",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 35,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "unrealized-securities-losses-tank",
+      "name": "Unrealized Losses Tank",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 40,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bnpl-phantom-debt-stack",
+      "name": "BNPL Phantom Debt",
+      "category": "Consumer & Housing",
+      "file": "consumer-jargon.js",
+      "lines": 57,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "plain-english-translator",
+      "name": "Plain English Translator",
+      "category": "Jargon Translators",
+      "file": "consumer-jargon.js",
+      "lines": 69,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "acronym-expander",
+      "name": "Acronym Expander",
+      "category": "Jargon Translators",
+      "file": "consumer-jargon.js",
+      "lines": 46,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "etymology-term-deconstruct",
+      "name": "Etymology Deconstruct",
+      "category": "Jargon Translators",
+      "file": "consumer-jargon.js",
+      "lines": 57,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "analogy-visual-card",
+      "name": "Analogy Visual Card",
+      "category": "Jargon Translators",
+      "file": "consumer-jargon.js",
+      "lines": 45,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "lexicon-glossary-card",
+      "name": "Lexicon Glossary Card",
+      "category": "Jargon Translators",
+      "file": "consumer-jargon.js",
+      "lines": 68,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "swift-clearing-bypass",
+      "name": "SWIFT Clearing Bypass",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 84,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "petrodollar-settlement-split",
+      "name": "Petrodollar Settlement Split",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 69,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "export-control-entity-list",
+      "name": "Export Control Entity List",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 60,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "strategic-petroleum-reserve-drain",
+      "name": "SPR Drain",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 63,
+      "segCount": 3,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "central-bank-liquidity-swap-lines",
+      "name": "CB Liquidity Swap Lines",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 85,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sovereign-wealth-fund-asset-allocation",
+      "name": "SWF Asset Allocation",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 61,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "shadow-tanker-fleet-tracker",
+      "name": "Shadow Tanker Fleet",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 63,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "chokepoint-insurance-war-risk",
+      "name": "War Risk Insurance Spike",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 41,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "critical-mineral-defense-stockpile",
+      "name": "Defense Mineral Stockpile",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 58,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "multipolar-trade-corridor",
+      "name": "Multipolar Trade Corridor",
+      "category": "Geopolitics & Sovereign Flows",
+      "file": "geopolitics-editorial.js",
+      "lines": 92,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "executive-memo-callout",
+      "name": "Executive Memo Callout",
+      "category": "Editorial Callouts",
+      "file": "geopolitics-editorial.js",
+      "lines": 69,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "stat-with-editorial-context",
+      "name": "Stat with Editorial Context",
+      "category": "Editorial Callouts",
+      "file": "geopolitics-editorial.js",
+      "lines": 51,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "timeline-milestone-bullets",
+      "name": "Timeline Milestone Bullets",
+      "category": "Editorial Callouts",
+      "file": "geopolitics-editorial.js",
+      "lines": 53,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "manifesto-bullet-reveal",
+      "name": "Manifesto Bullet Reveal",
+      "category": "Editorial Callouts",
+      "file": "geopolitics-editorial.js",
+      "lines": 51,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "pull-quote-focus",
+      "name": "Pull Quote Focus",
+      "category": "Editorial Callouts",
+      "file": "geopolitics-editorial.js",
+      "lines": 50,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "global-markets-grid",
+      "name": "Global Markets Grid",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 120,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "econ-calendar",
+      "name": "Economic Calendar",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 116,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "top-movers",
+      "name": "Top Movers Leaderboard",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 109,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "company-profile",
+      "name": "Company Profile Card",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 148,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "annotated-chart",
+      "name": "Annotated Stock Chart",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 174,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "cold-open-stat",
+      "name": "Cold-Open Stat",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 111,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "person-quote",
+      "name": "Person Quote Card",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 118,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "agenda-rundown",
+      "name": "Today's Agenda",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 89,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "key-takeaways",
+      "name": "Key Takeaways",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 101,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "disclaimer-card",
+      "name": "Disclaimer Card",
+      "category": "Daily Staples",
+      "file": "daily-staples.js",
+      "lines": 105,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "futures-strip",
+      "name": "Futures Strip",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 99,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "commodities-board",
+      "name": "Commodities Board",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 94,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "crypto-board",
+      "name": "Crypto Board",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 144,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bond-yield-board",
+      "name": "Bond Yield Board",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 162,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fx-dashboard",
+      "name": "FX Dashboard",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 87,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sector-treemap",
+      "name": "Sector Treemap",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 116,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "earnings-week",
+      "name": "Earnings Week Calendar",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 92,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "ipo-radar",
+      "name": "IPO Radar",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 92,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "ex-dividend",
+      "name": "Ex-Dividend Week",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 85,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "central-bank-board",
+      "name": "Central Bank Rates",
+      "category": "Market Boards",
+      "file": "market-boards.js",
+      "lines": 107,
+      "segCount": 5,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "comment-of-the-day",
+      "name": "Comment of the Day",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 122,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "poll-results",
+      "name": "Poll Results Reveal",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 108,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "prediction-scorecard",
+      "name": "Prediction Scorecard",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 122,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "term-of-the-day",
+      "name": "Term of the Day",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 103,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "midway-recap",
+      "name": "Midway Recap",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 97,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "next-video-teaser",
+      "name": "Next Video Teaser",
+      "category": "Engagement",
+      "file": "engagement-deepdive.js",
+      "lines": 116,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "analyst-ratings",
+      "name": "Analyst Ratings Board",
+      "category": "Company Deep-Dive",
+      "file": "engagement-deepdive.js",
+      "lines": 137,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "price-target-ladder",
+      "name": "Price Target Ladder",
+      "category": "Company Deep-Dive",
+      "file": "engagement-deepdive.js",
+      "lines": 116,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "insider-activity",
+      "name": "Insider Activity",
+      "category": "Company Deep-Dive",
+      "file": "engagement-deepdive.js",
+      "lines": 138,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "institutional-holders",
+      "name": "Institutional Holders",
+      "category": "Company Deep-Dive",
+      "file": "engagement-deepdive.js",
+      "lines": 98,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "daily-edition",
+      "name": "Daily Edition Card",
+      "category": "Openers & Hooks",
+      "file": "openers-storytelling.js",
+      "lines": 107,
+      "segCount": 6,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "three-things",
+      "name": "3 Things Today",
+      "category": "Openers & Hooks",
+      "file": "openers-storytelling.js",
+      "lines": 84,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "event-countdown",
+      "name": "Event Countdown",
+      "category": "Openers & Hooks",
+      "file": "openers-storytelling.js",
+      "lines": 132,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "opening-bell",
+      "name": "Opening Bell",
+      "category": "Openers & Hooks",
+      "file": "openers-storytelling.js",
+      "lines": 104,
+      "segCount": 5,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "then-vs-now",
+      "name": "Then vs Now",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 103,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "headline-stack",
+      "name": "Headline Stack",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 94,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "know-dont-know",
+      "name": "Know / Don't Know",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 83,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "how-it-works",
+      "name": "How It Works",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 151,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "history-timeline",
+      "name": "History Timeline",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 99,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "analogy-card",
+      "name": "Analogy Card",
+      "category": "Storytelling",
+      "file": "openers-storytelling.js",
+      "lines": 96,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "buyback-card",
+      "name": "Buyback Announcement",
+      "category": "Company Deep-Dive",
+      "file": "final-twelve.js",
+      "lines": 114,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "guidance-consensus",
+      "name": "Guidance vs Consensus",
+      "category": "Company Deep-Dive",
+      "file": "final-twelve.js",
+      "lines": 126,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "rate-path",
+      "name": "Rate Path Tracker",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 116,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "global-cpi",
+      "name": "Global CPI Comparison",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 103,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gdp-leaderboard",
+      "name": "GDP Growth Leaderboard",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 82,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "recession-gauge",
+      "name": "Recession Probability",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 122,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "geo-risk",
+      "name": "Geopolitical Risk Meter",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 122,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "policy-impact",
+      "name": "Policy → Sectors Impact",
+      "category": "Macro Policy",
+      "file": "final-twelve.js",
+      "lines": 111,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "milestone",
+      "name": "Milestone Celebration",
+      "category": "Engagement",
+      "file": "final-twelve.js",
+      "lines": 99,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "week-ahead",
+      "name": "Week Ahead Watchlist",
+      "category": "Closers",
+      "file": "final-twelve.js",
+      "lines": 90,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "endscreen-dual",
+      "name": "Endscreen (2 Videos)",
+      "category": "Closers",
+      "file": "final-twelve.js",
+      "lines": 121,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sources-strip",
+      "name": "Sources & Credits",
+      "category": "Closers",
+      "file": "final-twelve.js",
+      "lines": 99,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "title-card",
+      "name": "Big Title Intro",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 73,
+      "segCount": 4,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "section-header",
+      "name": "Section Header",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 66,
+      "segCount": 4,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "lower-third",
+      "name": "Lower Third",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 69,
+      "segCount": 5,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bullet-list",
+      "name": "Bullet List Reveal",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 70,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "numbered-list",
+      "name": "Numbered List",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 66,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "quote-card",
+      "name": "Quote Card",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 72,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "tweet-card",
+      "name": "Social Post Card",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 115,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "banner",
+      "name": "Insight Banner",
+      "category": "Text",
+      "file": "typography.js",
+      "lines": 93,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "kpi-counter",
+      "name": "KPI Counter",
+      "category": "Finance KPI",
+      "file": "finance-kpi.js",
+      "lines": 75,
+      "segCount": 4,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dual-kpi",
+      "name": "Dual KPI Cards",
+      "category": "Finance KPI",
+      "file": "finance-kpi.js",
+      "lines": 93,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "target-milestone",
+      "name": "Target Milestone",
+      "category": "Finance KPI",
+      "file": "finance-kpi.js",
+      "lines": 117,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bar-chart",
+      "name": "Bar Chart Reveal",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 83,
+      "segCount": 3,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "horizontal-bar",
+      "name": "Horizontal Bar Chart",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 76,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "line-chart",
+      "name": "Line Chart Reveal",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 126,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "area-chart",
+      "name": "Area Chart Reveal",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 113,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "donut-chart",
+      "name": "Donut Chart",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 116,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "candlestick-chart",
+      "name": "Candlestick Chart",
+      "category": "Charts",
+      "file": "finance-charts.js",
+      "lines": 118,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "stock-ticker",
+      "name": "Stock Ticker Card",
+      "category": "Finance Metrics",
+      "file": "finance-metrics.js",
+      "lines": 119,
+      "segCount": 6,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "crypto-sparkline",
+      "name": "Crypto Sparkline",
+      "category": "Finance Metrics",
+      "file": "finance-metrics.js",
+      "lines": 126,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "waterfall-pl",
+      "name": "Waterfall P&L",
+      "category": "Finance Metrics",
+      "file": "finance-metrics.js",
+      "lines": 134,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "fed-rate-gauge",
+      "name": "FOMC Rate Probability",
+      "category": "Macro Policy",
+      "file": "macro-policy.js",
+      "lines": 237,
+      "segCount": 9,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "yield-curve-inversion",
+      "name": "Yield Curve 2Y/10Y",
+      "category": "Macro Policy",
+      "file": "macro-policy.js",
+      "lines": 273,
+      "segCount": 4,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cpi-inflation-breakdown",
+      "name": "CPI Inflation Breakdown",
+      "category": "Macro Policy",
+      "file": "macro-policy.js",
+      "lines": 225,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "us-debt-clock",
+      "name": "US Debt Clock",
+      "category": "Macro Policy",
+      "file": "macro-policy.js",
+      "lines": 158,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "liquidity-tank",
+      "name": "Fed Balance Sheet Tank",
+      "category": "Macro Policy",
+      "file": "macro-policy.js",
+      "lines": 202,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "unemployment-phillips",
+      "name": "Labor Market Dashboard",
+      "category": "Labor Market",
+      "file": "labor-market.js",
+      "lines": 222,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "crude-oil-barrel",
+      "name": "Oil Barrel Breakdown",
+      "category": "Energy & Commodities",
+      "file": "energy-commodities.js",
+      "lines": 168,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "maritime-chokepoint",
+      "name": "Maritime Chokepoint",
+      "category": "Energy & Commodities",
+      "file": "energy-commodities.js",
+      "lines": 235,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "uranium-squeeze",
+      "name": "Uranium Supply Deficit",
+      "category": "Energy & Commodities",
+      "file": "energy-commodities.js",
+      "lines": 231,
+      "segCount": 4,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gold-dollar-scale",
+      "name": "Gold vs Dollar Scale",
+      "category": "Energy & Commodities",
+      "file": "energy-commodities.js",
+      "lines": 193,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "spr-gauge",
+      "name": "US SPR Capacity",
+      "category": "Macro Policy",
+      "file": "energy-commodities.js",
+      "lines": 215,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "clean-energy-density",
+      "name": "Energy Capacity Factor",
+      "category": "Energy & Commodities",
+      "file": "energy-commodities.js",
+      "lines": 182,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "nvidia-revenue-waterfall",
+      "name": "Nvidia Revenue Waterfall",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 215,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": true,
+      "isGauge": false
+    },
+    {
+      "id": "ai-datacenter-pipeline",
+      "name": "AI Power Pipeline",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 159,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "inference-cost-paradox",
+      "name": "Inference Cost Paradox",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 210,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "bitcoin-miner-pivot",
+      "name": "Miner AI Pivot",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 203,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "semi-supply-chain",
+      "name": "Chip Supply Chain",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 189,
+      "segCount": 4,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "big-tech-capex",
+      "name": "Big Tech CapEx Tracker",
+      "category": "Big Tech & AI",
+      "file": "big-tech-ai.js",
+      "lines": 174,
+      "segCount": 6,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fear-greed-gauge",
+      "name": "Fear & Greed Index",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 228,
+      "segCount": 7,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": true
+    },
+    {
+      "id": "market-breadth",
+      "name": "S&P 500 Breadth",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 184,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "nasdaq-liquidity",
+      "name": "24hr Liquidity Curve",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 200,
+      "segCount": 4,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "sector-heatmap",
+      "name": "Sector Heatmap",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 141,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "short-squeeze",
+      "name": "Short Squeeze Radar",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 185,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "vix-spike",
+      "name": "VIX Panic Meter",
+      "category": "Wall Street",
+      "file": "wall-street.js",
+      "lines": 208,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "pe-valuation",
+      "name": "P/E Multiple Benchmark",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 150,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "eps-beat-miss",
+      "name": "Earnings Beat / Miss",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 141,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fcf-drain",
+      "name": "FCF Yield Drain",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 201,
+      "segCount": 9,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "ma-map",
+      "name": "M&A Deal Card",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 165,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "debt-maturity-wall",
+      "name": "Debt Maturity Wall",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 140,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dividend-safety",
+      "name": "Dividend Safety Score",
+      "category": "Corporate Finance",
+      "file": "corporate-finance.js",
+      "lines": 186,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "dxy-radar",
+      "name": "Dollar Strength Radar",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 180,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": true,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "oil-inflation-tax",
+      "name": "Oil Import Squeeze",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 191,
+      "segCount": 6,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "brics-g7",
+      "name": "BRICS vs G7 GDP",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 193,
+      "segCount": 4,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "gold-reserves",
+      "name": "Central Bank Gold Buy",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 158,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "tariff-impact",
+      "name": "Tariff Price Ladder",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 141,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "fii-flows",
+      "name": "FII Flow Tracker",
+      "category": "Global Trade",
+      "file": "global-trade.js",
+      "lines": 173,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "delinquency-cliff",
+      "name": "Credit Delinquency Cliff",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 206,
+      "segCount": 5,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "mortgage-lock-in",
+      "name": "Mortgage Payment Shock",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 199,
+      "segCount": 8,
+      "tier": "Tier 1: Top-Tier Broadcast Quality",
+      "issues": [],
+      "strengths": [
+        "Bespoke Canvas architecture",
+        "Multi-phase motion choreography",
+        "Rich visual metaphors & shaders"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "savings-depletion",
+      "name": "Savings Rate Depletion",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 166,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cost-of-living",
+      "name": "Cost of Living Gap",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 147,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "trade-down-index",
+      "name": "Retail Trade-Down",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 178,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "layoff-tracker",
+      "name": "Layoff Tracker",
+      "category": "Consumer & Housing",
+      "file": "consumer-housing.js",
+      "lines": 159,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "headline-ticker",
+      "name": "Breaking Headline Ribbon",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 124,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": true,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "chapter-countdown",
+      "name": "Chapter Progress Bar",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 162,
+      "segCount": 5,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "citation-card",
+      "name": "Source Citation Card",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 145,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "myth-reality",
+      "name": "Myth vs Reality",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 163,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [
+        "Could benefit from subtle ambient motion/glow"
+      ],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "poll-prompt",
+      "name": "Community Poll Card",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 117,
+      "segCount": 4,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "subscribe-endscreen",
+      "name": "Subscribe Endscreen",
+      "category": "Storytelling",
+      "file": "storytelling.js",
+      "lines": 154,
+      "segCount": 8,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "comparison-card",
+      "name": "Comparison Card",
+      "category": "Comparison",
+      "file": "comparison.js",
+      "lines": 115,
+      "segCount": 3,
+      "tier": "Tier 2: Solid Production Ready",
+      "issues": [],
+      "strengths": [
+        "Clean layout",
+        "Clear data hierarchy",
+        "Good timing curves"
+      ],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "myth-fact",
+      "name": "Myth vs Fact",
+      "category": "Comparison",
+      "file": "comparison.js",
+      "lines": 66,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "pros-cons",
+      "name": "Pros & Cons",
+      "category": "Comparison",
+      "file": "comparison.js",
+      "lines": 78,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "risk-reward",
+      "name": "Risk / Reward",
+      "category": "Comparison",
+      "file": "comparison.js",
+      "lines": 73,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "stats-grid",
+      "name": "Stats Grid",
+      "category": "Business",
+      "file": "marketing.js",
+      "lines": 72,
+      "segCount": 2,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "category": "Business",
+      "file": "marketing.js",
+      "lines": 99,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "table",
+      "name": "Data Table",
+      "category": "Business",
+      "file": "marketing.js",
+      "lines": 80,
+      "segCount": 2,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "breaking-news",
+      "name": "Breaking News",
+      "category": "Marketing",
+      "file": "marketing.js",
+      "lines": 87,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "cta-outro",
+      "name": "CTA Outro",
+      "category": "Marketing",
+      "file": "marketing.js",
+      "lines": 89,
+      "segCount": 5,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "subscribe-bell",
+      "name": "Subscribe Bell",
+      "category": "Marketing",
+      "file": "marketing.js",
+      "lines": 94,
+      "segCount": 5,
+      "tier": "Tier 3: Moderate / Repetitive Styling",
+      "issues": [
+        "Standard box/bar layout",
+        "Limited motion staging",
+        "Repetitive visual formula"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    },
+    {
+      "id": "social-follow",
+      "name": "Social Follow",
+      "category": "Marketing",
+      "file": "marketing.js",
+      "lines": 79,
+      "segCount": 1,
+      "tier": "Tier 4: Basic / Repetitive / Needs Major Overhaul",
+      "issues": [
+        "Very short code implementation (<75 lines)",
+        "Rudimentary shapes/emojis",
+        "Minimal animation timing (<2 segs)",
+        "Lacks broadcast motion graphic feel"
+      ],
+      "strengths": [],
+      "isKineticText": false,
+      "isDiagram": false,
+      "isChart": false,
+      "isGauge": false
+    }
+  ]
+}

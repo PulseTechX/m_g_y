@@ -1,0 +1,3960 @@
+[
+  {
+    "id": "causality-domino-chain",
+    "name": "Causality Domino Chain",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "steps (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "trade-route-divert",
+    "name": "Trade Route Divert Map",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "routeA (text)",
+      "daysA (number)",
+      "routeB (text)",
+      "daysB (number)",
+      "extraCost (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "chiplet-exploded",
+    "name": "Chiplet Exploded View",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "layers (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "iceberg-risk",
+    "name": "Iceberg Shadow Risk",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "visibleLabel (text)",
+      "visiblePct (number)",
+      "hidden (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fed-statement-diff",
+    "name": "Fed Statement Redline",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "lines (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-pipes",
+    "name": "Liquidity Conduit Pipes",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "nodes (textarea)",
+      "valve (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "feedback-loop",
+    "name": "Vicious Feedback Loop",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "nodes (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "memory-bus-highway",
+    "name": "Memory Bus Highway",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "busA (number)",
+      "thrA (text)",
+      "busB (number)",
+      "thrB (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "court-docket",
+    "name": "Court Docket Ruling",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "court (text)",
+      "caseName (text)",
+      "ruling (textarea)",
+      "verdict (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "k-shaped-divergence",
+    "name": "K-Shaped Divergence",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "trunk (text)",
+      "upLabel (text)",
+      "upStat (text)",
+      "downLabel (text)",
+      "downStat (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sponge-saturation",
+    "name": "Sponge Saturation Tank",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "label (text)",
+      "absorbed (number)",
+      "capacity (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "t-account",
+    "name": "Balance Sheet T-Account",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "assets (textarea)",
+      "liabs (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "seniority-stack",
+    "name": "Liquidation Seniority Stack",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "rows (textarea)",
+      "assetsAvail (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "margin-call-cascade",
+    "name": "Margin Call Cascade",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "drop (number)",
+      "forced (number)",
+      "haircut (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "settlement-chokepoint",
+    "name": "Settlement Chokepoint",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "node (text)",
+      "volIn (text)",
+      "backlog (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "monopoly-radar",
+    "name": "Monopoly Node Radar",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "nodes (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sanctions-curtain",
+    "name": "Sanctions Iron Curtain",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "blocA (text)",
+      "blocB (text)",
+      "restricted (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subsea-cable",
+    "name": "Subsea Cable Highway",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "cable (text)",
+      "cap (text)",
+      "landA (text)",
+      "landB (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "energy-pipeline",
+    "name": "Energy Pipeline Network",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "source (text)",
+      "consumer (text)",
+      "before (number)",
+      "after (number)",
+      "lng (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tariff-ladder",
+    "name": "Tariff Escalation Ladder",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "countryA (text)",
+      "countryB (text)",
+      "rounds (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "shadow-bank",
+    "name": "Shadow Bank Intermediary",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "source (text)",
+      "intermediary (text)",
+      "borrower (text)",
+      "yieldA (number)",
+      "yieldB (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fx-swap-loop",
+    "name": "FX Swap Dollar Loop",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "basis (number)",
+      "volume (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "credit-multiplier",
+    "name": "Credit Creation Multiplier",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "base (number)",
+      "reserveRatio (number)",
+      "rounds (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "run-on-bank",
+    "name": "Run on the Bank Gauge",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "outflow (number)",
+      "threshold (number)",
+      "name (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bloc-polarizer",
+    "name": "Sovereign Bloc Polarizer",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "g7 (number)",
+      "brics (number)",
+      "nonAligned (number)",
+      "shifters (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "mineral-globe",
+    "name": "Mineral Concentration Globe",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "minerals (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "aid-capital-flow",
+    "name": "Sovereign Capital Flow",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "fund (text)",
+      "amount (number)",
+      "targets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "reserve-crosshair",
+    "name": "Reserve Days Crosshair",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "name (text)",
+      "stock (number)",
+      "daily (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sec-10k-highlighter",
+    "name": "SEC 10-K Risk Highlighter",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "company (text)",
+      "risk (textarea)",
+      "page (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dual-mandate",
+    "name": "Dual Mandate Scale",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "inflation (number)",
+      "inflTarget (number)",
+      "unemployment (number)",
+      "unempTarget (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "executive-order-seal",
+    "name": "Executive Order Seal",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "decree (textarea)",
+      "signer (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "antitrust-market-share-pie",
+    "name": "Antitrust Market Share Pie",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "company (text)",
+      "share (number)",
+      "threshold (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "hawk-dove-scale",
+    "name": "Central Banker Hawk-Dove Scale",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "governors (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "lobbying-funnel",
+    "name": "Lobbying Capital Funnel",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "source (text)",
+      "amount (number)",
+      "bill (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "patent-moat-shield",
+    "name": "Patent Moat Shield",
+    "category": "Regulatory & Law",
+    "description": "",
+    "fields": [
+      "drug (text)",
+      "expiry (text)",
+      "competitors (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-trap-drain",
+    "name": "Liquidity Trap Drain",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "stimulus (number)",
+      "leakage (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cantillon-pyramid",
+    "name": "Cantillon Effect Pyramid",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "top (text)",
+      "bottom (text)",
+      "inflation (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "flywheel-accelerator",
+    "name": "Flywheel Accelerator",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "nodes (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "moral-hazard-net",
+    "name": "Moral Hazard Safety Net",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "risk (text)",
+      "net (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "shrinkflation-scanner",
+    "name": "Shrinkflation Scanner",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "product (text)",
+      "oldWeight (text)",
+      "newWeight (text)",
+      "price (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "deal-structure-pie",
+    "name": "LBO Capital Stack",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "sponsor (number)",
+      "senior (number)",
+      "junk (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "debt-service-coverage-gauge",
+    "name": "Debt Service Coverage Ratio",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "noi (number)",
+      "debt (number)",
+      "threshold (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "revenue-mix-treemap",
+    "name": "Revenue Mix Treemap",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "segments (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "insider-dump-alert",
+    "name": "Insider Dump Alert",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "exec (text)",
+      "amount (number)",
+      "drop (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "free-cash-flow-burn-clock",
+    "name": "Free Cash Flow Burn Clock",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "cash (number)",
+      "burn (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "supply-chain-single-point-failure",
+    "name": "Supply Chain Chokepoint",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "chokepoint (text)",
+      "products (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "unit-economics-breakdown",
+    "name": "Unit Economics Waterfall",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "revenue (number)",
+      "cogs (number)",
+      "cac (number)",
+      "overhead (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "activist-investor-siege",
+    "name": "Activist Investor Siege",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "activist (text)",
+      "stake (number)",
+      "demand (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "capex-vs-depreciation-gap",
+    "name": "CapEx vs Depreciation Gap",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "capexGrowth (number)",
+      "deprBase (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "merger-synergy-matrix",
+    "name": "Merger Synergy Matrix",
+    "category": "Corporate Intelligence",
+    "description": "",
+    "fields": [
+      "companyA (text)",
+      "companyB (text)",
+      "headcount (number)",
+      "realEstate (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "historical-parallel-split",
+    "name": "Historical Parallel Split",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "todayLabel (text)",
+      "historyLabel (text)",
+      "metrics (textarea)",
+      "similarity (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crisis-phase-stepper",
+    "name": "Crisis Phase Stepper",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "phases (textarea)",
+      "currentPhase (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "event-ripple-chronometer",
+    "name": "Event Ripple Chronometer",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "event (text)",
+      "day0 (text)",
+      "day30 (text)",
+      "day90 (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "market-regime-matrix",
+    "name": "Market Regime Matrix",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "growth (number)",
+      "inflation (number)",
+      "regime (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "yield-curve-reversion-history",
+    "name": "Yield Curve Reversion History",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidation-cascade-meter",
+    "name": "Liquidation Cascade Meter",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "volume (number)",
+      "rate (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "policy-lag-ruler",
+    "name": "Policy Lag Ruler",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "action (text)",
+      "impact (text)",
+      "lagMonths (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bubble-anatomy-curve",
+    "name": "Bubble Anatomy Curve",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "stages (text)",
+      "currentStage (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "causality-domino-chain-b6",
+    "name": "Causality Domino Chain (Contagion)",
+    "category": "Crisis Anatomy",
+    "description": "",
+    "fields": [
+      "steps (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "iceberg-shadow-risk",
+    "name": "Iceberg Shadow Risk",
+    "category": "Economic Concepts",
+    "description": "",
+    "fields": [
+      "visible (textarea)",
+      "hidden (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "vicious-feedback-loop",
+    "name": "Vicious Feedback Loop",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "nodes (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "waterfall-seniority-stack",
+    "name": "Capital Structure Waterfall",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "tiers (textarea)",
+      "recovery (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "margin-call-cascade-b7",
+    "name": "Margin Call Cascade (Deleveraging)",
+    "category": "Financial Plumbing",
+    "description": "",
+    "fields": [
+      "drop (number)",
+      "haircut (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "trade-route-divert-map",
+    "name": "Trade Route Divert Map",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "route1 (text)",
+      "route2 (text)",
+      "extraDays (number)",
+      "extraCost (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sanctions-iron-curtain",
+    "name": "Sanctions Iron Curtain",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "target (text)",
+      "restricted (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tariff-escalation-ladder",
+    "name": "Tariff Escalation Ladder",
+    "category": "Geopolitics & Supply Chains",
+    "description": "",
+    "fields": [
+      "countryA (text)",
+      "countryB (text)",
+      "rounds (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "3d-chiplet-exploded-view",
+    "name": "3D Chiplet Exploded View",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "layers (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "memory-bus-highway-b7",
+    "name": "Memory Bus Highway (Bandwidth)",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "narrow (text)",
+      "wide (text)",
+      "throughput (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "datacenter-thermal-cooling",
+    "name": "Datacenter Thermal Cooling",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "temp (number)",
+      "method (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "inference-cost-collapse",
+    "name": "Inference Cost Collapse",
+    "category": "Hardware & Silicon",
+    "description": "",
+    "fields": [
+      "startCost (number)",
+      "endCost (number)",
+      "period (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "kinetic-statement-slam",
+    "name": "Kinetic Statement Slam",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "words (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "thesis-breakdown-card",
+    "name": "Thesis Breakdown Card",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "headline (text)",
+      "pillars (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "editorial-definition-card",
+    "name": "Editorial Definition Card",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "term (text)",
+      "pronunciation (text)",
+      "definition (textarea)",
+      "example (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "quote-attribution-spotlight",
+    "name": "Quote Attribution Spotlight",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "quote (textarea)",
+      "speaker (text)",
+      "role (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cross-examination-contrast",
+    "name": "Cross Examination Contrast",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "publicStatement (textarea)",
+      "internalDoc (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "regulatory-fine-print-reveal",
+    "name": "Regulatory Fine Print Reveal",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "hiddenClause (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "verdict-stamp-card",
+    "name": "Verdict Stamp Card",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "summary (textarea)",
+      "verdict (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "keyword-cloud-pulse",
+    "name": "Keyword Cloud Pulse",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "keywords (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "rhetorical-question-hook",
+    "name": "Rhetorical Question Hook",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "question (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "two-sided-argument-slider",
+    "name": "Two-Sided Argument Slider",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "bull (textarea)",
+      "bear (textarea)",
+      "weight (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "three-act-narrative-card",
+    "name": "Three-Act Narrative Card",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "setup (text)",
+      "catalyst (text)",
+      "aftermath (text)",
+      "activeAct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "number-headline-combo",
+    "name": "Number Headline Combo",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "number (text)",
+      "unit (text)",
+      "headline (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "audit-checklist-inspection",
+    "name": "Audit Checklist Inspection",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "items (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "headline-cascade-fader",
+    "name": "Headline Cascade Fader",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "headlines (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "insider-whistleblower-excerpt",
+    "name": "Insider Whistleblower Excerpt",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "redacted (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "core-takeaway-banner",
+    "name": "Core Takeaway Banner",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "takeaway (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fact-vs-myth-flipper",
+    "name": "Fact vs Myth Flipper",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "myth (textarea)",
+      "fact (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stat-counter-with-narrative",
+    "name": "Stat Counter with Narrative",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "stat (text)",
+      "unit (text)",
+      "context (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "executive-bio-profile",
+    "name": "Executive Bio Profile",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "name (text)",
+      "title (text)",
+      "aum (text)",
+      "timeline (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "chapter-act-title-card",
+    "name": "Chapter Act Title Card",
+    "category": "Kinetic Typography",
+    "description": "",
+    "fields": [
+      "numeral (text)",
+      "title (text)",
+      "subtitle (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "order-book-depth-ladder",
+    "name": "Order Book Depth Ladder",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "price (number)",
+      "spread (number)",
+      "wallSize (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dark-pool-volume-split",
+    "name": "Dark Pool Volume Split",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "offExchange (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gamma-squeeze-accelerator",
+    "name": "Gamma Squeeze Accelerator",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "strike (number)",
+      "delta (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "short-interest-float-tank",
+    "name": "Short Interest Float Tank",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "shortPct (number)",
+      "borrowFee (number)",
+      "squeezeTrigger (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "yield-curve-morpher",
+    "name": "Yield Curve Morpher",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "phase (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tri-party-repo-clearing",
+    "name": "Tri-Party Repo Clearing",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "volume (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "repo-haircut-discount",
+    "name": "Repo Haircut Discount",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "par (number)",
+      "haircut (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "vix-term-structure",
+    "name": "VIX Term Structure",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "mode (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cross-asset-correlation-matrix",
+    "name": "Cross-Asset Correlation Matrix",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-vacuum-drop",
+    "name": "Liquidity Vacuum Drop",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "dropPct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "put-call-ratio-dial",
+    "name": "Put/Call Ratio Dial",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "ratio (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bond-convexity-cliff",
+    "name": "Bond Convexity Cliff",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "etf-creation-redemption-basket",
+    "name": "ETF Creation/Redemption",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "settlement-fail-tracker",
+    "name": "Settlement Fail Tracker",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "fails (number)",
+      "threshold (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "currency-peg-pressure-band",
+    "name": "Currency Peg Pressure Band",
+    "category": "Markets & Derivatives",
+    "description": "",
+    "fields": [
+      "peg (number)",
+      "band (number)",
+      "pressure (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "leaked-email-chain",
+    "name": "Leaked Email Chain",
+    "category": "Investigative",
+    "description": "",
+    "fields": [
+      "from (text)",
+      "to (text)",
+      "subject (text)",
+      "body (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "redacted-declassification",
+    "name": "Redacted Declassification",
+    "category": "Investigative",
+    "description": "",
+    "fields": [
+      "revealed (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subpoena-evidence-tag",
+    "name": "Subpoena Evidence Tag",
+    "category": "Investigative",
+    "description": "",
+    "fields": [
+      "exhibit (text)",
+      "clause (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "boardroom-minutes-excerpt",
+    "name": "Boardroom Minutes Excerpt",
+    "category": "Investigative",
+    "description": "",
+    "fields": [
+      "decision (textarea)",
+      "vote (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "whistleblower-deposition-quote",
+    "name": "Whistleblower Deposition",
+    "category": "Investigative",
+    "description": "",
+    "fields": [
+      "quote (textarea)",
+      "role (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "debt-to-gdp-compounder",
+    "name": "Debt-to-GDP Compounder",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "threshold (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "quantitative-tightening-clock",
+    "name": "QT Balance Sheet Clock",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "startBS (number)",
+      "rate (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "petrodollar-recycling-loop",
+    "name": "Petrodollar Recycling Loop",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "taylor-rule-gauge",
+    "name": "Taylor Rule Gauge",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "actual (number)",
+      "taylor (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "inflation-components-basket",
+    "name": "Inflation Components Basket",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "components (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "seigniorage-money-printer",
+    "name": "Seigniorage Money Printer",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "cost (number)",
+      "face (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "greshams-law-displacement",
+    "name": "Gresham's Law Displacement",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sovereign-default-haircut-meter",
+    "name": "Sovereign Default Haircut",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "cases (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "real-yield-anchor",
+    "name": "Real Yield Anchor",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "nominal (number)",
+      "inflation (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "foreign-exchange-reserve-pie",
+    "name": "FX Reserve Composition",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "usd (number)",
+      "eur (number)",
+      "gold (number)",
+      "cny (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-multiplier-funnel",
+    "name": "Liquidity Multiplier Funnel",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "base (number)",
+      "multiplier (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "wage-price-spiral-staircase",
+    "name": "Wage-Price Spiral Staircase",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "interest-expense-budget-takeover",
+    "name": "Interest Expense Takeover",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "interest (number)",
+      "defense (number)",
+      "medicare (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gold-repatriation-flight",
+    "name": "Gold Repatriation Flight",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "tons (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fiscal-dominance-scale",
+    "name": "Fiscal Dominance Scale",
+    "category": "Macro & Sovereign Debt",
+    "description": "",
+    "fields": [
+      "deficit (number)",
+      "ratePower (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "single-word-impact-pulse",
+    "name": "Single Word Impact Pulse",
+    "category": "Kinetic Slams",
+    "description": "",
+    "fields": [
+      "word (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "staggered-kinetic-staircase",
+    "name": "Staggered Kinetic Staircase",
+    "category": "Kinetic Slams",
+    "description": "",
+    "fields": [
+      "words (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "word-strike-replacement",
+    "name": "Word Strike Replacement",
+    "category": "Kinetic Slams",
+    "description": "",
+    "fields": [
+      "myth (text)",
+      "truth (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "speed-reader-rsvp",
+    "name": "Speed Reader RSVP",
+    "category": "Kinetic Slams",
+    "description": "",
+    "fields": [
+      "words (text)",
+      "punchline (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "kinetic-split-screen-clash",
+    "name": "Kinetic Split Screen Clash",
+    "category": "Kinetic Slams",
+    "description": "",
+    "fields": [
+      "left (textarea)",
+      "right (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "lbo-debt-engineering-stack",
+    "name": "LBO Debt Engineering Stack",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "equity (number)",
+      "senior (number)",
+      "highYield (number)",
+      "mezz (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "debt-covenant-tripwire",
+    "name": "Debt Covenant Tripwire",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "current (number)",
+      "covenant (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "saas-magic-number-card",
+    "name": "SaaS Magic Number Card",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "arr (number)",
+      "ndr (number)",
+      "cacPayback (number)",
+      "rule40 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ebitda-add-back-dissector",
+    "name": "EBITDA Add-Back Dissector",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "addBacks (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dividend-payout-danger-zone",
+    "name": "Dividend Payout Danger Zone",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "fcf (number)",
+      "dividend (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "goodwill-impairment-write-down",
+    "name": "Goodwill Impairment",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "goodwill (number)",
+      "writedown (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "working-capital-cash-conversion-cycle",
+    "name": "Cash Conversion Cycle",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "dso (number)",
+      "dio (number)",
+      "dpo (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "share-count-dilution-ladder",
+    "name": "Share Count Dilution",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "startShares (number)",
+      "sbcPct (number)",
+      "years (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "golden-parachute-executive-payout",
+    "name": "Golden Parachute Payout",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "total (number)",
+      "components (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "spin-off-carve-out-tree",
+    "name": "Spin-Off Carve-Out Tree",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "parent (text)",
+      "children (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "corporate-bond-yield-spread",
+    "name": "Corporate Bond Yield Spread",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "ig (number)",
+      "hy (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "unit-margin-cost-stack",
+    "name": "Unit Margin Cost Stack",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "components (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "burn-rate-runway-countdown",
+    "name": "Burn Rate Runway Countdown",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "cash (number)",
+      "burn (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "activist-hedge-fund-campaign",
+    "name": "Activist Fund Campaign",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "fund (text)",
+      "stake (number)",
+      "demand (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "enterprise-value-bridge",
+    "name": "Enterprise Value Bridge",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "mcap (number)",
+      "debt (number)",
+      "cash (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "premises-to-conclusion-logic",
+    "name": "Premises to Conclusion",
+    "category": "Logic Frameworks",
+    "description": "",
+    "fields": [
+      "premise1 (text)",
+      "premise2 (text)",
+      "conclusion (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "if-then-conditional-card",
+    "name": "IF → THEN Conditional",
+    "category": "Logic Frameworks",
+    "description": "",
+    "fields": [
+      "condition (text)",
+      "consequence (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "the-three-rules-list",
+    "name": "The Three Rules List",
+    "category": "Logic Frameworks",
+    "description": "",
+    "fields": [
+      "rules (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "four-pillar-matrix",
+    "name": "Four Pillar Matrix",
+    "category": "Logic Frameworks",
+    "description": "",
+    "fields": [
+      "pillars (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cause-and-effect-split-card",
+    "name": "Cause & Effect Split",
+    "category": "Logic Frameworks",
+    "description": "",
+    "fields": [
+      "cause (text)",
+      "effect (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "transistor-nanometer-shrink",
+    "name": "Transistor Nanometer Shrink",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "high-na-euv-lithography-path",
+    "name": "High-NA EUV Lithography",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "silicon-interposer-micro-bridge",
+    "name": "Silicon Interposer Bridge",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ai-token-generation-energy-cost",
+    "name": "AI Token Energy Cost",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "gen1 (number)",
+      "gen2 (number)",
+      "gen3 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "data-center-pue-efficiency",
+    "name": "Data Center PUE",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "pue (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "nuclear-smr-datacenter-power",
+    "name": "Nuclear SMR Datacenter",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "output (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gpu-memory-bandwidth-bottleneck",
+    "name": "GPU Memory Wall",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "compute (number)",
+      "memory (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "wafer-yield-loss-heat-map",
+    "name": "Wafer Yield Heat Map",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "yieldPct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquid-immersion-vs-cold-plate",
+    "name": "Immersion vs Cold Plate",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "grid-frequency-stability-meter",
+    "name": "Grid Frequency Meter",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "freq (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "battery-gigafactory-capacity",
+    "name": "Gigafactory Capacity",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "capacity (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cloud-capex-depreciation-cliff",
+    "name": "CapEx Depreciation Cliff",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "serverLife (number)",
+      "chipObsolescence (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "rare-earth-refining-monopoly",
+    "name": "Rare Earth Refining Monopoly",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "refinedPct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "quantum-qubit-coherence-time",
+    "name": "Quantum Coherence Time",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "temp (number)",
+      "coherence (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "telecom-subsea-capacity-terabits",
+    "name": "Subsea Cable Capacity",
+    "category": "Tech & Semiconductors",
+    "description": "",
+    "fields": [
+      "startTbps (number)",
+      "endTbps (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "investigative-question-prompt",
+    "name": "Investigative Question Prompt",
+    "category": "Narrative Hooks",
+    "description": "",
+    "fields": [
+      "question (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "the-counter-intuitive-truth",
+    "name": "Counter-Intuitive Truth",
+    "category": "Narrative Hooks",
+    "description": "",
+    "fields": [
+      "myth (text)",
+      "truth (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "the-bottom-line-summary",
+    "name": "Bottom Line Summary",
+    "category": "Narrative Hooks",
+    "description": "",
+    "fields": [
+      "summary (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "myth-busting-red-stamp",
+    "name": "Myth Busting Stamp",
+    "category": "Narrative Hooks",
+    "description": "",
+    "fields": [
+      "myth (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "the-silent-risk-warning",
+    "name": "Silent Risk Warning",
+    "category": "Narrative Hooks",
+    "description": "",
+    "fields": [
+      "risk (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "mortgage-rate-lock-in-golden-handcuffs",
+    "name": "Mortgage Rate Lock-In",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "currentRate (number)",
+      "marketRate (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "affordability-gap-divergence",
+    "name": "Affordability Gap Divergence",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "rent-vs-own-monthly-spread",
+    "name": "Rent vs Own Spread",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "rent (number)",
+      "own (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "credit-score-migration-curve",
+    "name": "Credit Score Migration",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "startScore (number)",
+      "endScore (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "student-loan-payment-resumption",
+    "name": "Student Loan Resumption",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "payment (number)",
+      "households (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "credit-card-minimum-payment-trap",
+    "name": "Min Payment Trap",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "balance (number)",
+      "apr (number)",
+      "years (number)",
+      "interest (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "regional-bank-cre-exposure-ratio",
+    "name": "Regional Bank CRE Exposure",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "exposure (number)",
+      "threshold (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "real-wage-inflation-erosion",
+    "name": "Real Wage Erosion",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "nominal (number)",
+      "inflation (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "layoff-severance-runway",
+    "name": "Layoff Severance Runway",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "months (number)",
+      "savingsMonths (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gig-economy-dual-jobholder-tracker",
+    "name": "Dual Jobholder Tracker",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "pct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subprime-auto-repossession-spike",
+    "name": "Auto Repossession Spike",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "delinquency (number)",
+      "repos (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "consumer-sentiment-vs-hard-data",
+    "name": "Sentiment vs Hard Data",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "sentiment (number)",
+      "gdp (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "commercial-lease-expiration-cliff",
+    "name": "Lease Expiration Cliff",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "expiring (number)",
+      "months (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "unrealized-securities-losses-tank",
+    "name": "Unrealized Losses Tank",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "losses (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bnpl-phantom-debt-stack",
+    "name": "BNPL Phantom Debt",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "apps (text)",
+      "total (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "plain-english-translator",
+    "name": "Plain English Translator",
+    "category": "Jargon Translators",
+    "description": "",
+    "fields": [
+      "jargon (text)",
+      "plain (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "acronym-expander",
+    "name": "Acronym Expander",
+    "category": "Jargon Translators",
+    "description": "",
+    "fields": [
+      "acronym (text)",
+      "expanded (text)",
+      "significance (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "etymology-term-deconstruct",
+    "name": "Etymology Deconstruct",
+    "category": "Jargon Translators",
+    "description": "",
+    "fields": [
+      "term (text)",
+      "part1 (text)",
+      "part2 (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "analogy-visual-card",
+    "name": "Analogy Visual Card",
+    "category": "Jargon Translators",
+    "description": "",
+    "fields": [
+      "concept (text)",
+      "analogy (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "lexicon-glossary-card",
+    "name": "Lexicon Glossary Card",
+    "category": "Jargon Translators",
+    "description": "",
+    "fields": [
+      "term (text)",
+      "pronunciation (text)",
+      "pos (text)",
+      "definition (textarea)",
+      "example (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "swift-clearing-bypass",
+    "name": "SWIFT Clearing Bypass",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "alternatives (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "petrodollar-settlement-split",
+    "name": "Petrodollar Settlement Split",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "usd (number)",
+      "cny (number)",
+      "other (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "export-control-entity-list",
+    "name": "Export Control Entity List",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "restricted (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "strategic-petroleum-reserve-drain",
+    "name": "SPR Drain",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "current (number)",
+      "capacity (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "central-bank-liquidity-swap-lines",
+    "name": "CB Liquidity Swap Lines",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "amount (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sovereign-wealth-fund-asset-allocation",
+    "name": "SWF Asset Allocation",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "equities (number)",
+      "realestate (number)",
+      "pe (number)",
+      "gold (number)",
+      "bonds (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "shadow-tanker-fleet-tracker",
+    "name": "Shadow Tanker Fleet",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "tankers (number)",
+      "barrels (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "chokepoint-insurance-war-risk",
+    "name": "War Risk Insurance Spike",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "increase (number)",
+      "chokepoint (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "critical-mineral-defense-stockpile",
+    "name": "Defense Mineral Stockpile",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "minerals (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "multipolar-trade-corridor",
+    "name": "Multipolar Trade Corridor",
+    "category": "Geopolitics & Sovereign Flows",
+    "description": "",
+    "fields": [
+      "corridor (text)",
+      "route (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "executive-memo-callout",
+    "name": "Executive Memo Callout",
+    "category": "Editorial Callouts",
+    "description": "",
+    "fields": [
+      "header (text)",
+      "to (text)",
+      "excerpt (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stat-with-editorial-context",
+    "name": "Stat with Editorial Context",
+    "category": "Editorial Callouts",
+    "description": "",
+    "fields": [
+      "stat (text)",
+      "unit (text)",
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "timeline-milestone-bullets",
+    "name": "Timeline Milestone Bullets",
+    "category": "Editorial Callouts",
+    "description": "",
+    "fields": [
+      "milestones (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "manifesto-bullet-reveal",
+    "name": "Manifesto Bullet Reveal",
+    "category": "Editorial Callouts",
+    "description": "",
+    "fields": [
+      "principles (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "pull-quote-focus",
+    "name": "Pull Quote Focus",
+    "category": "Editorial Callouts",
+    "description": "",
+    "fields": [
+      "quote (textarea)",
+      "author (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "global-markets-grid",
+    "name": "Global Markets Grid",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "markets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "econ-calendar",
+    "name": "Economic Calendar",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "top-movers",
+    "name": "Top Movers Leaderboard",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "gainers (textarea)",
+      "losers (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "company-profile",
+    "name": "Company Profile Card",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "name (text)",
+      "sector (text)",
+      "marketCap (text)",
+      "pe (text)",
+      "divYield (text)",
+      "about (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "annotated-chart",
+    "name": "Annotated Stock Chart",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "values (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cold-open-stat",
+    "name": "Cold-Open Stat",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "stat (text)",
+      "context (text)",
+      "sub (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "person-quote",
+    "name": "Person Quote Card",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "name (text)",
+      "title (text)",
+      "quote (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "agenda-rundown",
+    "name": "Today's Agenda",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "items (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "key-takeaways",
+    "name": "Key Takeaways",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "disclaimer-card",
+    "name": "Disclaimer Card",
+    "category": "Daily Staples",
+    "description": "",
+    "fields": [
+      "channelName (text)",
+      "text (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "futures-strip",
+    "name": "Futures Strip",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "futures (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "commodities-board",
+    "name": "Commodities Board",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "commodities (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crypto-board",
+    "name": "Crypto Board",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "coins (textarea)",
+      "dominance (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bond-yield-board",
+    "name": "Bond Yield Board",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "y2 (number)",
+      "y10 (number)",
+      "y30 (number)",
+      "prev2 (number)",
+      "prev10 (number)",
+      "prev30 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fx-dashboard",
+    "name": "FX Dashboard",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "pairs (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sector-treemap",
+    "name": "Sector Treemap",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "sectors (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "earnings-week",
+    "name": "Earnings Week Calendar",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "days (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ipo-radar",
+    "name": "IPO Radar",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "ipos (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ex-dividend",
+    "name": "Ex-Dividend Week",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "central-bank-board",
+    "name": "Central Bank Rates",
+    "category": "Market Boards",
+    "description": "",
+    "fields": [
+      "banks (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "comment-of-the-day",
+    "name": "Comment of the Day",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "username (text)",
+      "handle (text)",
+      "comment (textarea)",
+      "likes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "poll-results",
+    "name": "Poll Results Reveal",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "question (text)",
+      "options (textarea)",
+      "totalVotes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "prediction-scorecard",
+    "name": "Prediction Scorecard",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "calls (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "term-of-the-day",
+    "name": "Term of the Day",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "term (text)",
+      "tag (text)",
+      "definition (textarea)",
+      "example (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "midway-recap",
+    "name": "Midway Recap",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "next-video-teaser",
+    "name": "Next Video Teaser",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "hook (text)",
+      "when (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "analyst-ratings",
+    "name": "Analyst Ratings Board",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "buy (number)",
+      "hold (number)",
+      "sell (number)",
+      "avgTarget (number)",
+      "currentPrice (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "price-target-ladder",
+    "name": "Price Target Ladder",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "targets (textarea)",
+      "currentPrice (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "insider-activity",
+    "name": "Insider Activity",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "buys (textarea)",
+      "sells (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "institutional-holders",
+    "name": "Institutional Holders",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "holders (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "daily-edition",
+    "name": "Daily Edition Card",
+    "category": "Openers & Hooks",
+    "description": "",
+    "fields": [
+      "showName (text)",
+      "edition (text)",
+      "date (text)",
+      "tagline (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "three-things",
+    "name": "3 Things Today",
+    "category": "Openers & Hooks",
+    "description": "",
+    "fields": [
+      "things (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "event-countdown",
+    "name": "Event Countdown",
+    "category": "Openers & Hooks",
+    "description": "",
+    "fields": [
+      "eventName (text)",
+      "countdown (text)",
+      "note (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "opening-bell",
+    "name": "Opening Bell",
+    "category": "Openers & Hooks",
+    "description": "",
+    "fields": [
+      "exchange (text)",
+      "time (text)",
+      "date (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "then-vs-now",
+    "name": "Then vs Now",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "metric (text)",
+      "thenValue (text)",
+      "thenYear (text)",
+      "nowValue (text)",
+      "nowYear (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "headline-stack",
+    "name": "Headline Stack",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "topic (text)",
+      "headlines (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "know-dont-know",
+    "name": "Know / Don't Know",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "topic (text)",
+      "known (textarea)",
+      "unknown (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "how-it-works",
+    "name": "How It Works",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "steps (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "history-timeline",
+    "name": "History Timeline",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "analogy-card",
+    "name": "Analogy Card",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "emoji (text)",
+      "concept (text)",
+      "analogy (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "buyback-card",
+    "name": "Buyback Announcement",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "company (text)",
+      "amount (number)",
+      "pctOfMkt (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "guidance-consensus",
+    "name": "Guidance vs Consensus",
+    "category": "Company Deep-Dive",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "metric (text)",
+      "guideLow (number)",
+      "guideHigh (number)",
+      "consensus (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "rate-path",
+    "name": "Rate Path Tracker",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "path (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "global-cpi",
+    "name": "Global CPI Comparison",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gdp-leaderboard",
+    "name": "GDP Growth Leaderboard",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "recession-gauge",
+    "name": "Recession Probability",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "probability (number)",
+      "model (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "geo-risk",
+    "name": "Geopolitical Risk Meter",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "score (number)",
+      "hotspots (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "policy-impact",
+    "name": "Policy → Sectors Impact",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "policy (text)",
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "milestone",
+    "name": "Milestone Celebration",
+    "category": "Engagement",
+    "description": "",
+    "fields": [
+      "number (number)",
+      "label (text)",
+      "channelName (text)",
+      "thanks (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "week-ahead",
+    "name": "Week Ahead Watchlist",
+    "category": "Closers",
+    "description": "",
+    "fields": [
+      "days (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "endscreen-dual",
+    "name": "Endscreen (2 Videos)",
+    "category": "Closers",
+    "description": "",
+    "fields": [
+      "video1 (text)",
+      "video2 (text)",
+      "channelName (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sources-strip",
+    "name": "Sources & Credits",
+    "category": "Closers",
+    "description": "",
+    "fields": [
+      "sources (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "title-card",
+    "name": "Big Title Intro",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "subtitle (text)",
+      "company (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "section-header",
+    "name": "Section Header",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "chapter (text)",
+      "title (text)",
+      "subtitle (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "lower-third",
+    "name": "Lower Third",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "name (text)",
+      "role (text)",
+      "company (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bullet-list",
+    "name": "Bullet List Reveal",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "bullets (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "numbered-list",
+    "name": "Numbered List",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "items (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "quote-card",
+    "name": "Quote Card",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "quote (textarea)",
+      "author (text)",
+      "role (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tweet-card",
+    "name": "Social Post Card",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "author (text)",
+      "handle (text)",
+      "text (textarea)",
+      "replies (text)",
+      "retweets (text)",
+      "likes (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "banner",
+    "name": "Insight Banner",
+    "category": "Text",
+    "description": "",
+    "fields": [
+      "label (text)",
+      "text (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "kpi-counter",
+    "name": "KPI Counter",
+    "category": "Finance KPI",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "value (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "growth (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dual-kpi",
+    "name": "Dual KPI Cards",
+    "category": "Finance KPI",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "label1 (text)",
+      "value1 (number)",
+      "prefix1 (text)",
+      "suffix1 (text)",
+      "delta1 (text)",
+      "label2 (text)",
+      "value2 (number)",
+      "prefix2 (text)",
+      "suffix2 (text)",
+      "delta2 (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "target-milestone",
+    "name": "Target Milestone",
+    "category": "Finance KPI",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "current (number)",
+      "target (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "label (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bar-chart",
+    "name": "Bar Chart Reveal",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "horizontal-bar",
+    "name": "Horizontal Bar Chart",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "line-chart",
+    "name": "Line Chart Reveal",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "area-chart",
+    "name": "Area Chart Reveal",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "donut-chart",
+    "name": "Donut Chart",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "labels (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "candlestick-chart",
+    "name": "Candlestick Chart",
+    "category": "Charts",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "candles (text)",
+      "labels (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stock-ticker",
+    "name": "Stock Ticker Card",
+    "category": "Finance Metrics",
+    "description": "",
+    "fields": [
+      "symbol (text)",
+      "company (text)",
+      "price (number)",
+      "change (text)",
+      "decimals (number)",
+      "tickerText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crypto-sparkline",
+    "name": "Crypto Sparkline",
+    "category": "Finance Metrics",
+    "description": "",
+    "fields": [
+      "symbol (text)",
+      "name (text)",
+      "price (number)",
+      "change (text)",
+      "values (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "waterfall-pl",
+    "name": "Waterfall P&L",
+    "category": "Finance Metrics",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "rows (text)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fed-rate-gauge",
+    "name": "FOMC Rate Probability",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "meetingDate (text)",
+      "probCut (number)",
+      "probPause (number)",
+      "probHike (number)",
+      "currentRate (number)",
+      "expectedMove (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "yield-curve-inversion",
+    "name": "Yield Curve 2Y/10Y",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "y1M (number)",
+      "y3M (number)",
+      "y6M (number)",
+      "y1Y (number)",
+      "y2Y (number)",
+      "y5Y (number)",
+      "y10Y (number)",
+      "y30Y (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cpi-inflation-breakdown",
+    "name": "CPI Inflation Breakdown",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "month (text)",
+      "headline (number)",
+      "core (number)",
+      "shelter (number)",
+      "services (number)",
+      "food (number)",
+      "energy (number)",
+      "goods (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "us-debt-clock",
+    "name": "US Debt Clock",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "totalDebt (number)",
+      "debtToGdp (number)",
+      "interestExpense (number)",
+      "perCitizen (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "liquidity-tank",
+    "name": "Fed Balance Sheet Tank",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "totalAssets (number)",
+      "peakAssets (number)",
+      "runoffRate (number)",
+      "reverseRepo (number)",
+      "bankReserves (number)",
+      "status (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "unemployment-phillips",
+    "name": "Labor Market Dashboard",
+    "category": "Labor Market",
+    "description": "",
+    "fields": [
+      "unemployment (number)",
+      "prevUnemployment (number)",
+      "nfp (number)",
+      "prevNfp (number)",
+      "wageGrowth (number)",
+      "targetUnemployment (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "crude-oil-barrel",
+    "name": "Oil Barrel Breakdown",
+    "category": "Energy & Commodities",
+    "description": "",
+    "fields": [
+      "benchmark (text)",
+      "crudePrice (number)",
+      "refining (number)",
+      "distribution (number)",
+      "taxes (number)",
+      "drillingMargin (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "maritime-chokepoint",
+    "name": "Maritime Chokepoint",
+    "category": "Energy & Commodities",
+    "description": "",
+    "fields": [
+      "chokepointName (text)",
+      "dailyFlow (number)",
+      "globalOilPct (number)",
+      "insuranceSpike (number)",
+      "transitDelay (number)",
+      "region (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "uranium-squeeze",
+    "name": "Uranium Supply Deficit",
+    "category": "Energy & Commodities",
+    "description": "",
+    "fields": [
+      "spotPrice (number)",
+      "annualDemand (number)",
+      "minedSupply (number)",
+      "secondarySupply (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gold-dollar-scale",
+    "name": "Gold vs Dollar Scale",
+    "category": "Energy & Commodities",
+    "description": "",
+    "fields": [
+      "goldPrice (number)",
+      "dxy (number)",
+      "goldMove (number)",
+      "dxyMove (number)",
+      "realYield (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "spr-gauge",
+    "name": "US SPR Capacity",
+    "category": "Macro Policy",
+    "description": "",
+    "fields": [
+      "currentSPR (number)",
+      "maxCapacity (number)",
+      "histAvg (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "clean-energy-density",
+    "name": "Energy Capacity Factor",
+    "category": "Energy & Commodities",
+    "description": "",
+    "fields": [
+      "nuclear (number)",
+      "gas (number)",
+      "wind (number)",
+      "solar (number)",
+      "powerOutput (number)",
+      "context (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "nvidia-revenue-waterfall",
+    "name": "Nvidia Revenue Waterfall",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "quarter (text)",
+      "dataCenter (number)",
+      "gaming (number)",
+      "enterprise (number)",
+      "automotive (number)",
+      "totalRevenue (number)",
+      "yoyGrowth (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ai-datacenter-pipeline",
+    "name": "AI Power Pipeline",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "companies (textarea)",
+      "totalGW (number)",
+      "projected2030 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "inference-cost-paradox",
+    "name": "Inference Cost Paradox",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "trainingCost (number)",
+      "inferencePerQuery (number)",
+      "enterpriseARPU (number)",
+      "queryVolume (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "bitcoin-miner-pivot",
+    "name": "Miner AI Pivot",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "minerTicker (text)",
+      "btcHashrate (number)",
+      "aiComputeMW (number)",
+      "totalMW (number)",
+      "leaseRevenue (number)",
+      "btcMargin (number)",
+      "aiMargin (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "semi-supply-chain",
+    "name": "Chip Supply Chain",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "node1 (textarea)",
+      "node2 (textarea)",
+      "node3 (textarea)",
+      "node4 (textarea)",
+      "leadTime (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "big-tech-capex",
+    "name": "Big Tech CapEx Tracker",
+    "category": "Big Tech & AI",
+    "description": "",
+    "fields": [
+      "companies (textarea)",
+      "year (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fear-greed-gauge",
+    "name": "Fear & Greed Index",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "score (number)",
+      "status (text)",
+      "prevClose (number)",
+      "yearAvg (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "market-breadth",
+    "name": "S&P 500 Breadth",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "top7Return (number)",
+      "other493Return (number)",
+      "concentration (number)",
+      "top7Names (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "nasdaq-liquidity",
+    "name": "24hr Liquidity Curve",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "peakVolume (number)",
+      "overnightVolume (number)",
+      "spreadNormal (number)",
+      "spreadOvernight (number)",
+      "flashCrashProb (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "sector-heatmap",
+    "name": "Sector Heatmap",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "sectors (textarea)",
+      "date (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "short-squeeze",
+    "name": "Short Squeeze Radar",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "shortInterest (number)",
+      "daysToCover (number)",
+      "borrowFee (number)",
+      "floatShorted (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "vix-spike",
+    "name": "VIX Panic Meter",
+    "category": "Wall Street",
+    "description": "",
+    "fields": [
+      "currentVIX (number)",
+      "dailyChange (number)",
+      "vix2008 (number)",
+      "vix2020 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "pe-valuation",
+    "name": "P/E Multiple Benchmark",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "peers (textarea)",
+      "industryMedian (number)",
+      "metric (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "eps-beat-miss",
+    "name": "Earnings Beat / Miss",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "company (text)",
+      "ticker (text)",
+      "epsExpected (number)",
+      "epsActual (number)",
+      "revExpected (number)",
+      "revActual (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fcf-drain",
+    "name": "FCF Yield Drain",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "netIncome (number)",
+      "opCashFlow (number)",
+      "capex (number)",
+      "sbc (number)",
+      "trueFCF (number)",
+      "fcfYield (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "ma-map",
+    "name": "M&A Deal Card",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "acquirer (text)",
+      "acquirerTicker (text)",
+      "target (text)",
+      "targetTicker (text)",
+      "dealValue (number)",
+      "premium (number)",
+      "cashPct (number)",
+      "stockPct (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "debt-maturity-wall",
+    "name": "Debt Maturity Wall",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "maturities (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dividend-safety",
+    "name": "Dividend Safety Score",
+    "category": "Corporate Finance",
+    "description": "",
+    "fields": [
+      "ticker (text)",
+      "divYield (number)",
+      "payoutRatio (number)",
+      "annualFCF (number)",
+      "safetyScore (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "dxy-radar",
+    "name": "Dollar Strength Radar",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "dxy (number)",
+      "eurusd (number)",
+      "usdjpy (number)",
+      "usdinr (number)",
+      "gbpusd (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "oil-inflation-tax",
+    "name": "Oil Import Squeeze",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "country (text)",
+      "currency (text)",
+      "importDependency (number)",
+      "oilBill (number)",
+      "currencyDelta (number)",
+      "forexDrain (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "brics-g7",
+    "name": "BRICS vs G7 GDP",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "bricsShare (number)",
+      "g7Share (number)",
+      "tradeShare (number)",
+      "popShare (number)",
+      "crossoverYear (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "gold-reserves",
+    "name": "Central Bank Gold Buy",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "countries (textarea)",
+      "totalTonnes (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "tariff-impact",
+    "name": "Tariff Price Ladder",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "baseCost (number)",
+      "tariffPct (number)",
+      "freight (number)",
+      "retailMarkup (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "fii-flows",
+    "name": "FII Flow Tracker",
+    "category": "Global Trade",
+    "description": "",
+    "fields": [
+      "market (text)",
+      "dailyFlow (number)",
+      "monthlyCumulative (number)",
+      "ytdCumulative (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "delinquency-cliff",
+    "name": "Credit Delinquency Cliff",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "ccDelinquency (number)",
+      "autoDelinquency (number)",
+      "totalCardDebt (number)",
+      "level2008 (number)",
+      "level2019 (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "mortgage-lock-in",
+    "name": "Mortgage Payment Shock",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "homePrice (number)",
+      "lowRate (number)",
+      "highRate (number)",
+      "loanTerm (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "savings-depletion",
+    "name": "Savings Rate Depletion",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "currentRate (number)",
+      "peakRate (number)",
+      "histAvg (number)",
+      "excessSavings (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cost-of-living",
+    "name": "Cost of Living Gap",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "housing (number)",
+      "groceries (number)",
+      "energy (number)",
+      "healthcare (number)",
+      "wages (number)",
+      "period (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "trade-down-index",
+    "name": "Retail Trade-Down",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "premiumShare (number)",
+      "privateLabelGrowth (number)",
+      "discountRetailer (text)",
+      "discountRevenue (number)",
+      "savingsPerBasket (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "layoff-tracker",
+    "name": "Layoff Tracker",
+    "category": "Consumer & Housing",
+    "description": "",
+    "fields": [
+      "monthlyData (textarea)",
+      "topCompanies (text)",
+      "sectorSplit (text)",
+      "totalYTD (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "headline-ticker",
+    "name": "Breaking Headline Ribbon",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "topicTag (text)",
+      "headline (text)",
+      "statText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "chapter-countdown",
+    "name": "Chapter Progress Bar",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "currentChapter (number)",
+      "totalChapters (number)",
+      "topicTitle (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "citation-card",
+    "name": "Source Citation Card",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "source (text)",
+      "date (text)",
+      "quote (textarea)",
+      "page (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "myth-reality",
+    "name": "Myth vs Reality",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "myth (textarea)",
+      "reality (textarea)",
+      "metric (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "poll-prompt",
+    "name": "Community Poll Card",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "question (text)",
+      "optionA (text)",
+      "optionB (text)",
+      "cta (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subscribe-endscreen",
+    "name": "Subscribe Endscreen",
+    "category": "Storytelling",
+    "description": "",
+    "fields": [
+      "channelHandle (text)",
+      "milestone (text)",
+      "ctaText (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "comparison-card",
+    "name": "Comparison Card",
+    "category": "Comparison",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "leftTitle (text)",
+      "leftValue (number)",
+      "rightTitle (text)",
+      "rightValue (number)",
+      "prefix (text)",
+      "suffix (text)",
+      "decimals (number)",
+      "leftColor (color)",
+      "rightColor (color)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "myth-fact",
+    "name": "Myth vs Fact",
+    "category": "Comparison",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "myth (textarea)",
+      "fact (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "pros-cons",
+    "name": "Pros & Cons",
+    "category": "Comparison",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "pros (textarea)",
+      "cons (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "risk-reward",
+    "name": "Risk / Reward",
+    "category": "Comparison",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "riskLabel (text)",
+      "riskValue (number)",
+      "rewardLabel (text)",
+      "rewardValue (number)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "stats-grid",
+    "name": "Stats Grid",
+    "category": "Business",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "stats (textarea)",
+      "decimals (number)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "timeline",
+    "name": "Timeline",
+    "category": "Business",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "events (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "table",
+    "name": "Data Table",
+    "category": "Business",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "col1 (text)",
+      "col2 (text)",
+      "col3 (text)",
+      "rows (textarea)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "breaking-news",
+    "name": "Breaking News",
+    "category": "Marketing",
+    "description": "",
+    "fields": [
+      "headline (text)",
+      "sub (text)",
+      "source (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "cta-outro",
+    "name": "CTA Outro",
+    "category": "Marketing",
+    "description": "",
+    "fields": [
+      "headline (text)",
+      "sub (text)",
+      "button (text)",
+      "website (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "subscribe-bell",
+    "name": "Subscribe Bell",
+    "category": "Marketing",
+    "description": "",
+    "fields": [
+      "channel (text)",
+      "tagline (text)",
+      "button (text)",
+      "accent (color)"
+    ]
+  },
+  {
+    "id": "social-follow",
+    "name": "Social Follow",
+    "category": "Marketing",
+    "description": "",
+    "fields": [
+      "title (text)",
+      "platform1 (text)",
+      "handle1 (text)",
+      "platform2 (text)",
+      "handle2 (text)",
+      "accent (color)"
+    ]
+  }
+]
